@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecopia - Create an account</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="assets/style.css" rel="stylesheet">
+</head>
+
+<body class="auth-page register-page">
+
+    <div class="split-layout">
+
+        <!-- LEFT PANEL (BRANDING) -->
+        <div class="split-left">
+            <div class="glow-1"></div>
+            <div class="glow-2"></div>
+            <div class="mesh-pattern"></div>
+
+            <div class="left-content-wrapper testimonial-centered">
+                <a href="#" class="brand-logo brand-logo-absolute brand-logo-register">
+                    <img src="images/logo-white.svg" alt="Ecopia" width="160px">
+                </a>
+
+                <div class="left-hero">
+                    <h1 class="left-title text-white">The Circle of Sustainability </h1>
+                    <p class="left-subtitle"> Manage your Eco Trade Anywhere </p>
+                </div>
+
+                <div class="testimonial-carousel-wrap" id="testimonialCarousel">
+                    <div class="glass-card testimonial-card testimonial-main">
+                        <p class="glass-quote">"This analytics platform is a game-changer! It's easy to use, provides
+                            valuable insights, and has helped me make smarter business decisions. I highly recommend
+                            it."
+                        </p>
+                        <div class="glass-author mt-4">
+                            <img src="https://i.pravatar.cc/150?img=11" class="glass-avatar p-0 border-0" alt="Casey"
+                                style="object-fit: cover;">
+                            <div class="author-info">
+                                <h4>Casey Bachmeyer</h4>
+                                <p>Founder, Sisyphus Ventures</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card testimonial-card testimonial-peek">
+                        <p class="glass-quote">"I have been using this platform for my business and it's been amazing!
+                            It provided the visibility we needed to scale instantly."
+                        </p>
+                        <div class="glass-author mt-4">
+                            <div class="glass-avatar">AJ</div>
+                            <div class="author-info">
+                                <h4>Alex Johnson</h4>
+                                <p>CEO, Global Green Network</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card testimonial-card">
+                        <p class="glass-quote">"The verification process is seamless and the customer support is
+                            top-notch.
+                            Highly recommend to any sustainable business owner."
+                        </p>
+                        <div class="glass-author mt-4">
+                            <img src="https://i.pravatar.cc/150?img=32" class="glass-avatar p-0 border-0" alt="Sarah"
+                                style="object-fit: cover;">
+                            <div class="author-info">
+                                <h4>Sarah Williams</h4>
+                                <p>Head of Operations, EcoTech</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card testimonial-card">
+                        <p class="glass-quote">"We've seen our efficiency double since we started using this. It's
+                            so intuitive and fast, an absolute joy to use for global trades."
+                        </p>
+                        <div class="glass-author mt-4">
+                            <img src="https://i.pravatar.cc/150?img=12" class="glass-avatar p-0 border-0" alt="Mike"
+                                style="object-fit: cover;">
+                            <div class="author-info">
+                                <h4>Mike Ross</h4>
+                                <p>Director, Green Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-dots">
+                    <div class="dot active"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT PANEL (FORM) -->
+        <div class="split-right">
+            <div class="form-container position-relative">
+                <a href="dashboard.html" class="d-lg-none mx-auto mb-4 d-block text-center">
+                    <img src="images/logo.svg" alt="Ecopia" width="140">
+                </a>
+                <h2 class="form-title">Create an account</h2>
+                <p class="form-subtitle">Fill in your details below to get started.</p>
+
+                <!-- Social Auth (Modern professional touch) -->
+                <!-- <div class="social-auth">
+                    <button class="social-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                                fill="#4285F4" />
+                            <path
+                                d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                                fill="#34A853" />
+                            <path
+                                d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"
+                                fill="#FBBC05" />
+                            <path
+                                d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                                fill="#EA4335" />
+                        </svg>
+                        Continue with Google
+                    </button>
+                    <button class="social-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#0A66C2"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                        Continue with LinkedIn
+                    </button>
+                </div> -->
+
+                <!-- <div class="divider">or register with email</div> -->
+
+                <form action="#">
+
+                    <div class="mb-2">
+                        <label class="form-label">Register as <span class="text-danger">*</span></label>
+                        <select class="form-select" id="roleTypeSelect" style="cursor: pointer;" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="source">Source</option>
+                            <option value="trader">Trader</option>
+                            <option value="dealer">Dealer</option>
+                            <option value="wholesaler">Wholesaler</option>
+                            <option value="exporter">Exporter</option>
+                        </select>
+
+                        <!-- Dynamic SubType Selection -->
+                        <div class="dynamic-field mt-2" id="subTypeContainer">
+                            <label class="form-label" id="subTypeLabel">Source Type <span
+                                    class="text-danger">*</span></label>
+                            <select class="form-select" id="subTypeSelect" required>
+                                <option value="" disabled selected>Select a type</option>
+                            </select>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- Dual Columns -->
+                    <div class="row g-3 mb-2">
+                        <div class="col-md-6">
+                            <label class="form-label">First name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" placeholder="John">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Last name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" placeholder="Doe">
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-2">
+                        <label class="form-label">Business Email <span class="text-danger">*</span></label>
+                        <input type="email" class="form-control" placeholder="john@ecopia.com">
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="mb-2">
+                        <label class="form-label">Phone Number <span class="text-danger">*</span></label>
+                        <div class="phone-group">
+                            <div class="phone-prefix">
+                                <img src="https://flagcdn.com/w20/bd.png" alt="BD" width="20" class="">
+                                +880
+                            </div>
+                            <input type="tel" class="phone-input" placeholder="1712 123456">
+                        </div>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="mb-2">
+                        <label class="form-label">Password <span class="text-danger">*</span></label>
+                        <div class="password-wrapper">
+                            <input type="password" class="form-control pe-5" placeholder="Create a strong password">
+                            <svg class="password-toggle" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="mt-2 text-muted" style="font-size: 12px; font-weight: 500;">Must be at least 8
+                            characters long.</div>
+                    </div>
+
+                    <!-- Trade License Upload (aesthetic dropzone) -->
+                    <div class="mb-2">
+                        <div class="d-flex align-items-center justify-content-between mb-2">
+                            <label class="form-label mb-0">Documents Upload (Optional)</label>
+
+                            <button type="button" class="btn btn-link p-0 text-decoration-none" id="helpModalBtn"
+                                style="color: #006949;">
+                                <i class="fa fa-question-circle fa-lg"></i>
+                            </button>
+                        </div>
+                        <label class="upload-zone d-block mb-0 position-relative">
+                            <input type="file" class="position-absolute top-0 start-0 w-100 h-100 opacity-0"
+                                style="cursor: pointer; z-index: 5;">
+                            <svg class="upload-icon mx-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <div class="upload-text">Upload Trade License</div>
+                            <div class="upload-sub">Drag & drop or <span
+                                    style="color:var(--primary); font-weight:700;">browse file</span></div>
+                        </label>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label class="form-label">Address (optional) </label>
+                        <input type="email" class="form-control"
+                            placeholder="eg: Borak Zahir Tower, Karwan Bazar, Dhaka">
+                    </div>
+
+
+
+                    <!-- Custom Checkbox for Terms -->
+                    <label class="custom-checkbox">
+                        <input type="checkbox" id="termsPolicy" onchange="toggleSubmit()">
+                        <span class="checkmark"></span>
+                        <span class="checkbox-label">
+                            I agree to the Ecopia <a href="#">Terms of Service</a> and acknowledge the <a
+                                href="#">Privacy Policy</a>.
+                        </span>
+                    </label>
+
+                    <!-- Submit Action (Dynamic state) -->
+                    <button type="button" class="btn-submit disabled-state" id="submitBtn">
+                        Create Account
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+
+                    <!-- Login Redirect -->
+                    <div class="login-link">
+                        Already have an account? <a href="login.html">Log in</a>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Instruction Modal Overlay -->
+    <div class="custom-modal-backdrop" id="docHelpModal">
+        <div class="custom-modal-content">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h4 class="mb-0" style="font-weight: 700; font-family: var(--font-display);"> Documents upload guideline
+                </h4>
+                <button type="button" class="btn-close" id="closeModalBtn" aria-label="Close"></button>
+            </div>
+
+            <div class="alert-info-box mb-4">
+                <div class="d-flex gap-2">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#0d6efd" class="flex-shrink-0"
+                        style="margin-top: 2px;">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V11H13V17ZM13 9H11V7H13V9Z" />
+                    </svg>
+                    <p class="mb-0 text-primary-dark" style="font-size: 14px; font-weight: 500;">
+                        This step ensures that the registering entity is legitimate and matches the uploaded business
+                        documents.
+                    </p>
+                </div>
+            </div>
+
+            <ul class="modal-list mb-4">
+                <li>Make sure the shop front and shop name are clearly visible.</li>
+                <li>Ensure the documents are well-lit and not blurry.</li>
+                <li>Avoid large reflections or glare when taking pictures.</li>
+            </ul>
+
+            <div class="sample-image-box">
+                <div class="sample-grid">
+                    <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Sample 1">
+                    <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Sample 2">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                        alt="Sample 3">
+                </div>
+                <p class="sample-caption mt-3 mb-0 text-center">Examples of correct document captures</p>
+            </div>
+
+            <button type="button" class="btn btn-primary w-100" id="understandBtn"
+                style="padding: 14px; border-radius: 12px; font-weight: 700; background-color: #0d6efd;">Got it,
+                Proceed</button>
+        </div>
+    </div>
+
+    <!-- Registration Success Modal Overlay -->
+    <div class="custom-modal-backdrop" id="successModal">
+        <div class="success-card m-3">
+            <!-- Graphic Section -->
+            <div class="success-icon-wrapper">
+                <div class="confetti confetti-diamond-g"></div>
+                <div class="confetti confetti-star-r">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2C12.5 2 13 2.5 13 3V8.5L17.5 6C18 5.7 18.6 6 18.8 6.5C19.1 7 18.9 7.6 18.4 7.8L13.8 10.5L18.4 13.2C18.9 13.4 19.1 14 18.8 14.5C18.6 15 18 15.3 17.5 15L13 12.5V18C13 18.5 12.5 19 12 19C11.5 19 11 18.5 11 18V12.5L6.5 15C6 15.3 5.4 15 5.2 14.5C4.9 14 5.1 13.4 5.6 13.2L10.2 10.5L5.6 7.8C5.1 7.6 4.9 7 5.2 6.5C5.4 6 6 5.7 6.5 6L11 8.5V3C11 2.5 11.5 2 12 2Z" />
+                    </svg>
+                </div>
+                <div class="confetti confetti-circle-o"></div>
+                <div class="confetti confetti-asterisk-p">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+                        <line x1="12" y1="5" x2="12" y2="19" />
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                        <line x1="7.05" y1="7.05" x2="16.95" y2="16.95" />
+                        <line x1="7.05" y1="16.95" x2="16.95" y2="7.05" />
+                    </svg>
+                </div>
+                <div class="confetti confetti-diamond-b"></div>
+                <div class="confetti confetti-circle-pink"></div>
+
+                <div class="success-icon-bg">
+                    <div class="success-icon-inner">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Section -->
+            <div class="success-content">
+                <h2 class="success-title">Successfully Registered</h2>
+                <p class="success-desc">Your registration process complete successfully, you need to wait for our admin
+                    team to access this app</p>
+            </div>
+
+            <!-- Action Section -->
+            <div class="success-action">
+                <button class="btn-success-action" id="successOkBtn">Login Now</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Toggle the visual state of the submit button based on checkbox checking
+        function toggleSubmit() {
+            const check = document.getElementById('termsPolicy');
+            const btn = document.getElementById('submitBtn');
+            if (check.checked) {
+                btn.classList.remove('disabled-state');
+            } else {
+                btn.classList.add('disabled-state');
+            }
+        }
+
+        // Handle dynamic subtypes based on Role selection
+        document.addEventListener('DOMContentLoaded', () => {
+            const roleSelect = document.getElementById('roleTypeSelect');
+            const subTypeContainer = document.getElementById('subTypeContainer');
+            const subTypeLabel = document.getElementById('subTypeLabel');
+            const subTypeSelect = document.getElementById('subTypeSelect');
+
+            const sourceOptions = [
+                { value: 'individual', text: 'Individual' },
+                { value: 'households', text: 'Households' },
+                { value: 'institute', text: 'Institute' },
+                { value: 'business', text: 'Business' },
+                { value: 'govt-office', text: 'Govt-Office' }
+            ];
+
+            function updateSubTypes(role) {
+                // Clear current options and set the default option
+                subTypeSelect.innerHTML = '<option value="" disabled selected>Select a type</option>';
+
+                if (role === 'source') {
+                    subTypeContainer.classList.add('show');
+                    subTypeLabel.innerHTML = 'Source Type <span class="text-danger">*</span>';
+                    sourceOptions.forEach(opt => {
+                        subTypeSelect.add(new Option(opt.text, opt.value));
+                    });
+                } else {
+                    // Hide subtype for other roles
+                    subTypeContainer.classList.remove('show');
+                }
+            }
+
+            // Listen for changes
+            roleSelect.addEventListener('change', (e) => {
+                updateSubTypes(e.target.value);
+            });
+
+            // Initialize on load
+            updateSubTypes(roleSelect.value);
+        });
+
+        // Testimonial Carousel Auto-Swiping
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.testimonial-card');
+            const dots = document.querySelectorAll('.carousel-dots .dot');
+            let currentIndex = 0;
+            const totalCards = cards.length;
+
+            if (totalCards === 0) return;
+
+            function updateCarousel() {
+                // Remove states
+                cards.forEach(card => {
+                    card.classList.remove('testimonial-main', 'testimonial-peek');
+                });
+                dots.forEach(dot => dot.classList.remove('active'));
+
+                // Set new main
+                cards[currentIndex].classList.add('testimonial-main');
+                dots[currentIndex].classList.add('active');
+
+                // Set peek (the next one in line)
+                let peekIndex = (currentIndex + 1) % totalCards;
+                cards[peekIndex].classList.add('testimonial-peek');
+            }
+
+            // Loop every 4.5 seconds
+            setInterval(() => {
+                currentIndex = (currentIndex + 1) % totalCards;
+                updateCarousel();
+            }, 4500);
+
+            // Manual click dots support
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    currentIndex = index;
+                    updateCarousel();
+                });
+            });
+        });
+
+        // Modal Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('docHelpModal');
+            const openBtn = document.getElementById('helpModalBtn');
+            const closeBtn = document.getElementById('closeModalBtn');
+            const understandBtn = document.getElementById('understandBtn');
+
+            function openModal() {
+                modal.classList.add('show');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeModal() {
+                modal.classList.remove('show');
+                document.body.style.overflow = '';
+            }
+
+            openBtn.addEventListener('click', openModal);
+            closeBtn.addEventListener('click', closeModal);
+            understandBtn.addEventListener('click', closeModal);
+
+            // Close on outside click
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    closeModal();
+                }
+            });
+        });
+
+        // Submit Button > Success Modal Trigger
+        document.addEventListener('DOMContentLoaded', () => {
+            const submitBtn = document.getElementById('submitBtn');
+            const successModal = document.getElementById('successModal');
+            const successOkBtn = document.getElementById('successOkBtn');
+
+            submitBtn.addEventListener('click', (e) => {
+                e.preventDefault(); // Prevent page reload during demo
+                if (!submitBtn.classList.contains('disabled-state')) {
+                    successModal.classList.add('show');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+
+            // Close the success modal or redirect
+            successOkBtn.addEventListener('click', () => {
+                successModal.classList.remove('show');
+                document.body.style.overflow = '';
+                window.location.href = 'login.html';
+            });
+        });
+    </script>
+
+</body>
+
+</html>

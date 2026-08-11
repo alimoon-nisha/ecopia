@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Ecopia Circular Marketplace</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link href="assets/style.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <!-- Unified Ecommerce Header -->
+    <header class="ecommerce-header sticky-top">
+        <!-- Top Utility Bar -->
+        <div class="top-utility-bar py-2 d-none d-md-block border-bottom bg-white">
+            <div class="container-fluid px-4 px-lg-5 d-flex justify-content-between">
+                <div class="d-flex gap-4">
+                    <a href="#" class="text-secondary text-decoration-none fw-medium"><i
+                            class="bi bi-shield-check me-1 text-theme"></i> 100% Certified Circular Materials</a>
+                    <a href="#" class="text-secondary text-decoration-none fw-medium"><i
+                            class="bi bi-truck me-1 text-theme"></i> Global FOB & CIF Shipping</a>
+                </div>
+                <div class="d-flex gap-4">
+                    <a href="#" class="text-secondary text-decoration-none fw-medium"><i
+                            class="bi bi-translate text-theme"></i> EN / BN</a>
+                    <a href="#" class="text-secondary text-decoration-none fw-medium">Order Status</a>
+                    <a href="#" class="text-secondary text-decoration-none fw-medium">Support Center</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="container-fluid px-4 px-lg-5 py-3 bg-white">
+            <div class="d-flex align-items-center justify-content-between">
+                <a href="dashboard.html" class="text-decoration-none d-flex align-items-center gap-2 flex-shrink-0">
+                    <img src="images/logo.svg" alt="Ecopia Logo" width="130" style="margin-right: -4px;">
+                </a>
+
+                <!-- Deep Search -->
+                <div class="search-wrapper d-none d-md-block mx-4" style="max-width: 650px; width: 100%;">
+                    <div class="position-relative">
+                        <i class="bi bi-search position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"></i>
+                        <input type="text"
+                            class="form-control rounded-pill bg-gray-50 border-0 py-2 ps-5 pe-5 shadow-none"
+                            placeholder="Search high-grade PET, sorted metals, eco-resins..."
+                            style="font-size: 0.95rem; height: 48px; border: 1px solid transparent; transition: all 0.3s;"
+                            onfocus="this.style.backgroundColor='#fff'; this.style.borderColor='rgba(5, 150, 105, 0.5)'; this.style.boxShadow='0 0 0 4px rgba(5, 150, 105, 0.1)';"
+                            onblur="this.style.backgroundColor='var(--gray-50)'; this.style.borderColor='transparent'; this.style.boxShadow='none';">
+                        <button class="btn btn-theme rounded-pill position-absolute top-0 end-0 h-100 px-4 fw-bold"
+                            style="background-color: var(--theme-dark);">Search</button>
+                    </div>
+                </div>
+
+                <!-- Account & Cart Icons -->
+                <div class="d-flex align-items-center gap-2 gap-sm-4 flex-shrink-0">
+                    <a data-bs-toggle="collapse" href="#mobileSearch"
+                        class="header-icon-btn d-md-none border bg-light position-relative"
+                        style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 50%;">
+                        <i class="bi bi-search"></i>
+                    </a>
+
+                    <!-- Account Dropdown -->
+                    <div class="dropdown">
+                        <button
+                            class="cat-link border-0 bg-transparent text-decoration-none font-display fw-bold text-dark d-flex align-items-center px-0 py-2 shadow-none"
+                            type="button" data-bs-toggle="dropdown" aria-expanded="false" style="font-size: 0.9rem;">
+                            <img src="https://ui-avatars.com/api/?name=Ali+Trader&background=0d382d&color=fff"
+                                class="rounded-circle shadow-sm" width="40" height="40" alt="Avatar">
+                            <div class="d-none d-xl-flex flex-column text-start lh-1 ms-2">
+                                <span class="fw-bold text-dark font-display" style="font-size: 0.95rem;">Ali
+                                    Trader</span>
+                                <span class="text-muted fw-semibold" style="font-size: 0.75rem;">Premium Seller</span>
+                            </div>
+                            <i class="bi bi-chevron-down text-muted ms-1 d-none d-xl-block"
+                                style="font-size: 0.7rem;"></i>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end shadow-lg border-0 mt-2 p-3"
+                            style="width: 240px; border-radius: 20px;">
+                            <li><a class="dropdown-item py-2 fw-medium rounded text-theme bg-light" href="user-dashboard.html">
+                                <i class="bi bi-grid-fill me-2 text-theme"></i> Overview</a>
+                            </li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="user-dashboard.html#new-orders">
+                                <i class="bi bi-bag-plus me-2 text-muted"></i> New Order</a>
+                            </li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="user-dashboard.html#buy-history">
+                                <i class="bi bi-cart-check me-2 text-muted"></i> Buy History</a>
+                            </li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="user-dashboard.html#sell-history">
+                                <i class="bi bi-basket2 me-2 text-muted"></i> Sell History</a>
+                            </li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="user-dashboard.html#products">
+                                <i class="bi bi-boxes me-2 text-muted"></i> Products</a>
+                            </li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="user-dashboard.html#overview">
+                                <i class="bi bi-person me-2 text-muted"></i> Profile</a>
+                            </li>
+                            <li><hr class="dropdown-divider my-2 opacity-10"></li>
+                            <li><a class="dropdown-item py-2 fw-medium text-danger rounded" href="login.html">
+                                <i class="bi bi-box-arrow-right me-2 text-danger"></i> Log Out</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Cart Toggle -->
+                    <button class="btn header-icon-btn position-relative" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas"
+                        style="background-color: var(--gray-50); border-radius: 50%; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--gray-200); transition: var(--transition-smooth);"
+                        onmouseover="this.style.backgroundColor='#fff'; this.style.borderColor='var(--theme-dark)'"
+                        onmouseout="this.style.backgroundColor='var(--gray-50)'; this.style.borderColor='var(--gray-200)'">
+                        <i class="bi bi-bag fs-5 text-dark m-0"></i>
+                        <span
+                            class="cart-counter position-absolute align-items-center justify-content-center border border-white"
+                            style="top: -2px; right: -2px; width: 20px; height: 20px; border-radius: 50%; background-color: var(--theme-accent); color: white; font-size: 0.65rem; font-weight: bold; display: flex;">2</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Search Collapse -->
+        <div class="collapse" id="mobileSearch">
+            <div class="bg-gray-50 px-4 py-3 border-bottom d-md-none">
+                <div class="position-relative">
+                    <i class="bi bi-search position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"></i>
+                    <input type="text" class="form-control rounded-pill bg-white border-0 py-2 ps-5 shadow-none"
+                        placeholder="Search eco-materials..." style="height: 48px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Categories Ribbon -->
+        <div class="border-top border-gray-100 bg-white" style="position: relative; z-index: 1020;">
+            <div class="container-fluid px-4 px-lg-5 py-2">
+                <div class="d-flex align-items-center">
+                    <div class="dropdown">
+                        
+                        <ul class="dropdown-menu shadow-lg border-0 mt-2 p-3"
+                            style="width: 250px; border-radius: 20px;">
+                            <li>
+                                <h6 class="dropdown-header text-uppercase tracking-wide fw-bold text-muted ps-2"
+                                    style="font-size: 0.75rem;">Materials</h6>
+                            </li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="products.html">PET Flakes &
+                                    Resins</a></li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="products.html">Cardboard &
+                                    Paper</a></li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="products.html">Scrap Metals</a>
+                            </li>
+                            <li><a class="dropdown-item py-2 fw-medium rounded" href="products.html">Industrial
+                                    Glass</a></li>
+                            <li>
+                                <hr class="dropdown-divider my-2 opacity-50">
+                            </li>
+                            <li><a class="dropdown-item py-2 fw-bold text-theme rounded" href="products.html"><i
+                                        class="bi bi-shop me-2"></i> All Categories</a></li>
+                        </ul>
+                    </div>
+                    <div class="d-flex align-items-center overflow-x-auto ms-3 border-start ps-3"
+                        style="scrollbar-width: none; -ms-overflow-style: none;">
+                        <style>
+                            .overflow-x-auto::-webkit-scrollbar {
+                                display: none;
+                            }
+                        </style>
+                        <nav class="d-flex align-items-center gap-4" style="white-space: nowrap;">
+                            <a href="#"
+                                class="cat-link text-decoration-none fw-semibold text-secondary px-0 py-2 active"
+                                style="font-size: 0.9rem; color: var(--theme-dark) !important;">All Products</a>
+                            <a href="#" class="cat-link text-decoration-none fw-semibold text-secondary px-0 py-2"
+                                style="font-size: 0.9rem;">Premium Flakes</a>
+                            <a href="#" class="cat-link text-decoration-none fw-semibold text-secondary px-0 py-2"
+                                style="font-size: 0.9rem;">Cardboard & Paper</a>
+                            <a href="#" class="cat-link text-decoration-none fw-semibold text-secondary px-0 py-2"
+                                style="font-size: 0.9rem;">Scrap Metal</a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container-fluid px-4 px-lg-5 py-4 mt-2">
+        <!-- Page Title & Breadcrumbs -->
+        <div class="mb-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-1" style="font-size: 0.82rem;">
+                    <li class="breadcrumb-item"><a href="dashboard.html"
+                            class="text-secondary text-decoration-none">Home</a></li>
+                    <li class="breadcrumb-item active text-dark fw-bold" aria-current="page">All Products</li>
+                </ol>
+            </nav>
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+                <h1 class="font-display fw-bold text-dark mb-0 h3">All Circular Materials</h1>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="text-secondary me-2" style="font-size: 0.88rem;">Showing 24 of 124 results</span>
+                    <button
+                        class="btn btn-white border border-gray-200 px-3 py-2 rounded-3 d-flex align-items-center gap-2 d-lg-none"
+                        type="button" data-bs-toggle="offcanvas" data-bs-target="#filterOffcanvas">
+                        <i class="bi bi-filter"></i> Filters
+                    </button>
+                    <div class="dropdown">
+                        <button
+                            class="btn btn-white border border-gray-200 px-3 py-2 rounded-3 dropdown-toggle d-flex align-items-center gap-2"
+                            type="button" data-bs-toggle="dropdown">
+                            Sort by: Featured
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                            <li><a class="dropdown-item py-2 active" href="#">Featured</a></li>
+                            <li><a class="dropdown-item py-2" href="#">Newest First</a></li>
+                            <li><a class="dropdown-item py-2" href="#">Price: Low to High</a></li>
+                            <li><a class="dropdown-item py-2" href="#">Price: High to Low</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Sidebar Filters (Desktop) -->
+            <aside class="col-lg-3 d-none d-lg-block">
+                <div class="sticky-top" style="top: 180px;">
+                    <div class="bg-white rounded-4 border border-gray-100 p-4 shadow-sm mb-4">
+                        <div class="d-flex align-items-center justify-content-between mb-4">
+                            <h5 class="font-display fw-bold mb-0" style="font-size: 1rem;">Filters</h5>
+                            <button class="btn btn-link btn-sm text-theme text-decoration-none p-0 fw-bold">Clear
+                                All</button>
+                        </div>
+
+                        <!-- Categories Filter -->
+                        <div class="mb-4 pb-4 border-bottom border-gray-100">
+                            <h6 class="fw-bold text-dark mb-3" style="font-size: 0.9rem;">Categories</h6>
+                            <div class="d-flex flex-column gap-2">
+                                <label class="custom-checkbox">
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                    <span class="checkbox-label">PET Flakes & Resins</span>
+                                    <span class="badge bg-gray-50 text-secondary ms-auto fw-medium border">42</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span class="checkbox-label">Cardboard & Paper</span>
+                                    <span class="badge bg-gray-50 text-secondary ms-auto fw-medium border">18</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span class="checkbox-label">Scrap Metal</span>
+                                    <span class="badge bg-gray-50 text-secondary ms-auto fw-medium border">31</span>
+                                </label>
+                                <label class="custom-checkbox">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span class="checkbox-label">Industrial Glass</span>
+                                    <span class="badge bg-gray-50 text-secondary ms-auto fw-medium border">12</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Price Range Filter -->
+                        <div class="mb-4 pb-4 border-bottom border-gray-100">
+                            <h6 class="fw-bold text-dark mb-3" style="font-size: 0.9rem;">Price Range (৳/kg)</h6>
+                            <div class="row g-2">
+                                <div class="col-6"><input type="number"
+                                        class="form-control form-control-sm border-gray-200" placeholder="Min"></div>
+                                <div class="col-6"><input type="number"
+                                        class="form-control form-control-sm border-gray-200" placeholder="Max"></div>
+                            </div>
+                            <input type="range" class="form-range mt-3 theme-range" min="0" max="250" value="100">
+                        </div>
+
+                        <!-- Grade Filter -->
+                        <div class="mb-0">
+                            <h6 class="fw-bold text-dark mb-3" style="font-size: 0.9rem;">Material Grade</h6>
+                            <div class="d-flex flex-wrap gap-2">
+                                <button class="btn btn-outline-gray-200 btn-xs rounded-pill filter-pill active">Premium
+                                    A+</button>
+                                <button class="btn btn-outline-gray-200 btn-xs rounded-pill filter-pill">Industrial
+                                    B</button>
+                                <button class="btn btn-outline-gray-200 btn-xs rounded-pill filter-pill">Mix
+                                    Grade</button>
+                                <button class="btn btn-outline-gray-200 btn-xs rounded-pill filter-pill">Baled
+                                    Only</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Product Grid -->
+            <div class="col-lg-9">
+                <div class="row g-3 g-md-4">
+                    <!-- Product Item 1 -->
+                    <div class="col-sm-6 col-md-4 col-xl-4 col-xxl-3">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-img-wrap">
+                                <div class="product-badges">
+                                    <span class="badge-clean"><i class="bi bi-star-fill text-accent me-1"></i> Grade
+                                        A+</span>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1530587191325-3db32d826c18?w=400&h=300&fit=crop"
+                                    alt="PET Flakes" class="cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">
+                            </div>
+                            <div class="product-content shadow-sm">
+                                <div class="product-vendor d-flex align-items-center gap-2 mb-2">
+                                    <img src="https://ui-avatars.com/api/?name=EcoTech+Ltd&background=0d382d&color=fff"
+                                        class="rounded-circle" width="20" height="20" alt="Vendor">
+                                    <span class="fw-bold text-theme" style="font-size: 0.72rem;">EcoTech Ltd.</span>
+                                    <span class="text-muted ms-auto" style="font-size: 0.65rem;"><i
+                                            class="bi bi-star-fill text-warning me-1"></i>4.9</span>
+                                </div>
+                                <h3 class="product-title cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">Clear PET Flakes (Premium Hot Washed)</h3>
+                                <p class="product-spec">Contamination < 50ppm. Ideal for high-end textile spinning.</p>
+                                        <div class="product-meta">
+                                            <div>
+                                                <span class="product-price">৳ 45.00</span><span class="text-muted"
+                                                    style="font-size: 0.85rem;"> / kg</span>
+                                                <span class="product-moq">MOQ: 5 Tons</span>
+                                            </div>
+                                            <button class="btn-cart-icon"><i class="bi bi-plus-lg"></i></button>
+                                        </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Item 2 -->
+                    <div class="col-sm-6 col-md-4 col-xl-4 col-xxl-3">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-img-wrap">
+                                <div class="product-badges">
+                                    <span class="badge-clean">Industrial</span>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1591872203534-278fc084969e?w=400&h=300&fit=crop"
+                                    alt="Cardboard" class="cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">
+                            </div>
+                            <div class="product-content shadow-sm">
+                                <div class="product-vendor d-flex align-items-center gap-2 mb-2">
+                                    <img src="https://ui-avatars.com/api/?name=PaperCycle&background=0d382d&color=fff"
+                                        class="rounded-circle" width="20" height="20" alt="Vendor">
+                                    <span class="fw-bold text-theme" style="font-size: 0.72rem;">PaperCycle</span>
+                                    <span class="text-muted ms-auto" style="font-size: 0.65rem;"><i
+                                            class="bi bi-star-fill text-warning me-1"></i>4.7</span>
+                                </div>
+                                <h3 class="product-title cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">Pressed OCC Cardboard Bales</h3>
+                                <p class="product-spec">Premium dry corrugated cardboard. Standard mill size bales.</p>
+                                <div class="product-meta">
+                                    <div>
+                                        <span class="product-price">৳ 22.50</span><span class="text-muted"
+                                            style="font-size: 0.85rem;"> / kg</span>
+                                        <span class="product-moq">MOQ: 20 Tons</span>
+                                    </div>
+                                    <button class="btn-cart-icon"><i class="bi bi-plus-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Item 3 -->
+                    <div class="col-sm-6 col-md-4 col-xl-4 col-xxl-3">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-img-wrap">
+                                <div class="product-badges">
+                                    <span class="badge-clean">Pellets</span>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1610484826967-09f248dc55d1?w=400&h=300&fit=crop"
+                                    alt="HDPE" class="cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">
+                            </div>
+                            <div class="product-content shadow-sm">
+                                <div class="product-vendor d-flex align-items-center gap-2 mb-2">
+                                    <img src="https://ui-avatars.com/api/?name=Global+Resins&background=0d382d&color=fff"
+                                        class="rounded-circle" width="20" height="20" alt="Vendor">
+                                    <span class="fw-bold text-theme" style="font-size: 0.72rem;">Global Resins</span>
+                                    <span class="text-muted ms-auto" style="font-size: 0.65rem;"><i
+                                            class="bi bi-star-fill text-warning me-1"></i>4.8</span>
+                                </div>
+                                <h3 class="product-title cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">HDPE Injection Grade Pellets (Black)</h3>
+                                <p class="product-spec">Superior impact resilience for heavy duty industrial molds.</p>
+                                <div class="product-meta">
+                                    <div>
+                                        <span class="product-price">৳ 58.00</span><span class="text-muted"
+                                            style="font-size: 0.85rem;"> / kg</span>
+                                        <span class="product-moq">MOQ: 12 Tons</span>
+                                    </div>
+                                    <button class="btn-cart-icon"><i class="bi bi-plus-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Item 4 -->
+                    <div class="col-sm-6 col-md-4 col-xl-4 col-xxl-3">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-img-wrap">
+                                <div class="product-badges">
+                                    <span class="badge-clean" style="color: #dc2626;">Mixed Grade</span>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1574635392415-4148e583645b?w=400&h=300&fit=crop"
+                                    alt="Glass" class="cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">
+                            </div>
+                            <div class="product-content shadow-sm">
+                                <div class="product-vendor d-flex align-items-center gap-2 mb-2">
+                                    <img src="https://ui-avatars.com/api/?name=Vitro+Recycle&background=0d382d&color=fff"
+                                        class="rounded-circle" width="20" height="20" alt="Vendor">
+                                    <span class="fw-bold text-theme" style="font-size: 0.72rem;">Vitro-Recycle</span>
+                                    <span class="text-muted ms-auto" style="font-size: 0.65rem;"><i
+                                            class="bi bi-star-fill text-warning me-1"></i>4.6</span>
+                                </div>
+                                <h3 class="product-title cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">Crushed Mixed Cullet Glass</h3>
+                                <p class="product-spec">Sorted by size, cleaned of ceramics and metallic residue.</p>
+                                <div class="product-meta">
+                                    <div>
+                                        <span class="product-price">৳ 12.00</span><span class="text-muted"
+                                            style="font-size: 0.85rem;"> / kg</span>
+                                        <span class="product-moq">MOQ: 25 Tons</span>
+                                    </div>
+                                    <button class="btn-cart-icon"><i class="bi bi-plus-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Item 5 -->
+                    <div class="col-sm-6 col-md-4 col-xl-4 col-xxl-3">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-img-wrap">
+                                <div class="product-badges">
+                                    <span class="badge-clean">Metals</span>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1558484664-92931481d36d?w=400&h=300&fit=crop"
+                                    alt="Aluminum" class="cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">
+                            </div>
+                            <div class="product-content shadow-sm">
+                                <div class="product-vendor d-flex align-items-center gap-2 mb-2">
+                                    <img src="https://ui-avatars.com/api/?name=Gulf+Scrap&background=0d382d&color=fff"
+                                        class="rounded-circle" width="20" height="20" alt="Vendor">
+                                    <span class="fw-bold text-theme" style="font-size: 0.72rem;">Gulf Scrap</span>
+                                    <span class="text-muted ms-auto" style="font-size: 0.65rem;"><i
+                                            class="bi bi-star-fill text-warning me-1"></i>4.9</span>
+                                </div>
+                                <h3 class="product-title cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">Scrapped Aluminum (Engine Grade)</h3>
+                                <p class="product-spec">Cleanly harvested engine blocks. No mixed heavy metals.</p>
+                                <div class="product-meta">
+                                    <div>
+                                        <span class="product-price">৳ 145.00</span><span class="text-muted"
+                                            style="font-size: 0.85rem;"> / kg</span>
+                                        <span class="product-moq">MOQ: 10 Tons</span>
+                                    </div>
+                                    <button class="btn-cart-icon"><i class="bi bi-plus-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Item 6 -->
+                    <div class="col-sm-6 col-md-4 col-xl-4 col-xxl-3">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-img-wrap">
+                                <div class="product-badges">
+                                    <span class="badge-clean"><i class="bi bi-star-fill text-accent me-1"></i>
+                                        Insulated</span>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1590231934250-4824f114170e?w=400&h=300&fit=crop"
+                                    alt="Copper" class="cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">
+                            </div>
+                            <div class="product-content shadow-sm">
+                                <div class="product-vendor d-flex align-items-center gap-2 mb-2">
+                                    <img src="https://ui-avatars.com/api/?name=WireFlow&background=0d382d&color=fff"
+                                        class="rounded-circle" width="20" height="20" alt="Vendor">
+                                    <span class="fw-bold text-theme" style="font-size: 0.72rem;">WireFlow</span>
+                                    <span class="text-muted ms-auto" style="font-size: 0.65rem;"><i
+                                            class="bi bi-star-fill text-warning me-1"></i>4.8</span>
+                                </div>
+                                <h3 class="product-title cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">Insulated Copper Wire (Millberry)</h3>
+                                <p class="product-spec">99.9% Pure copper content expected after stripping process.</p>
+                                <div class="product-meta">
+                                    <div>
+                                        <span class="product-price">৳ 850.00</span><span class="text-muted"
+                                            style="font-size: 0.85rem;"> / kg</span>
+                                        <span class="product-moq">MOQ: 2 Tons</span>
+                                    </div>
+                                    <button class="btn-cart-icon"><i class="bi bi-plus-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Item 7 -->
+                    <div class="col-sm-6 col-md-4 col-xl-4 col-xxl-3">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-img-wrap">
+                                <div class="product-badges">
+                                    <span class="badge-clean">Baled</span>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=400&h=300&fit=crop"
+                                    alt="LDPE" class="cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">
+                            </div>
+                            <div class="product-content shadow-sm">
+                                <div class="product-vendor d-flex align-items-center gap-2 mb-2">
+                                    <img src="https://ui-avatars.com/api/?name=PlastX+Solution&background=0d382d&color=fff"
+                                        class="rounded-circle" width="20" height="20" alt="Vendor">
+                                    <span class="fw-bold text-theme" style="font-size: 0.72rem;">PlastX Solution</span>
+                                    <span class="text-muted ms-auto" style="font-size: 0.65rem;"><i
+                                            class="bi bi-star-fill text-warning me-1"></i>4.7</span>
+                                </div>
+                                <h3 class="product-title cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">Clear LDPE Film Bales (Grade A)</h3>
+                                <p class="product-spec">Natural clear 98/2 LDPE film. Clean and post-industrial source.
+                                </p>
+                                <div class="product-meta">
+                                    <div>
+                                        <span class="product-price">৳ 38.00</span><span class="text-muted"
+                                            style="font-size: 0.85rem;"> / kg</span>
+                                        <span class="product-moq">MOQ: 18 Tons</span>
+                                    </div>
+                                    <button class="btn-cart-icon"><i class="bi bi-plus-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Item 8 -->
+                    <div class="col-sm-6 col-md-4 col-xl-4 col-xxl-3">
+                        <div class="product-card h-100 d-flex flex-column">
+                            <div class="product-img-wrap">
+                                <div class="product-badges">
+                                    <span class="badge-clean" style="color: #1a1a1a;">Heavy Scrap</span>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=400&h=300&fit=crop"
+                                    alt="Steel" class="cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">
+                            </div>
+                            <div class="product-content shadow-sm">
+                                <div class="product-vendor d-flex align-items-center gap-2 mb-2">
+                                    <img src="https://ui-avatars.com/api/?name=IronVault&background=0d382d&color=fff"
+                                        class="rounded-circle" width="20" height="20" alt="Vendor">
+                                    <span class="fw-bold text-theme" style="font-size: 0.72rem;">IronVault</span>
+                                    <span class="text-muted ms-auto" style="font-size: 0.65rem;"><i
+                                            class="bi bi-star-fill text-warning me-1"></i>4.9</span>
+                                </div>
+                                <h3 class="product-title cursor-pointer" data-bs-toggle="modal"
+                                    data-bs-target="#productDetailModal">Heavy Melting Steel (HMS 1&2)</h3>
+                                <p class="product-spec">Structural steel mix. Density > 0.7 t/m³. Cut to standard size.
+                                </p>
+                                <div class="product-meta">
+                                    <div>
+                                        <span class="product-price">৳ 52.00</span><span class="text-muted"
+                                            style="font-size: 0.85rem;"> / kg</span>
+                                        <span class="product-moq">MOQ: 50 Tons</span>
+                                    </div>
+                                    <button class="btn-cart-icon"><i class="bi bi-plus-lg"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pagination -->
+                <div class="mt-5 d-flex justify-content-center">
+                    <nav aria-label="Product navigation">
+                        <ul class="pagination pagination-md gap-2">
+                            <li class="page-item"><a
+                                    class="page-link rounded-circle border-0 bg-white shadow-sm text-dark d-flex align-items-center justify-content-center"
+                                    href="#" style="width: 40px; height: 40px;"><i class="bi bi-chevron-left"></i></a>
+                            </li>
+                            <li class="page-item active"><a
+                                    class="page-link rounded-circle border-0 shadow-sm d-flex align-items-center justify-content-center"
+                                    href="#"
+                                    style="width: 40px; height: 40px; background-color: var(--theme-dark);">1</a></li>
+                            <li class="page-item"><a
+                                    class="page-link rounded-circle border-0 bg-white shadow-sm text-dark d-flex align-items-center justify-content-center"
+                                    href="#" style="width: 40px; height: 40px;">2</a></li>
+                            <li class="page-item"><a
+                                    class="page-link rounded-circle border-0 bg-white shadow-sm text-dark d-flex align-items-center justify-content-center"
+                                    href="#" style="width: 40px; height: 40px;">3</a></li>
+                            <li class="page-item"><a
+                                    class="page-link rounded-circle border-0 bg-white shadow-sm text-dark d-flex align-items-center justify-content-center"
+                                    href="#" style="width: 40px; height: 40px;"><i class="bi bi-chevron-right"></i></a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toast Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+        <div id="cartToast" class="toast align-items-center text-white bg-dark border-0 rounded-4 shadow-lg"
+            role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex px-1 py-1">
+                <div class="toast-body d-flex align-items-center gap-3 font-display">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center"
+                        style="width: 32px; height: 32px; background-color: rgba(16, 185, 129, 0.2);">
+                        <i class="bi bi-check-lg" style="color: #10b981; font-size: 1.25rem;"></i>
+                    </div>
+                    <div class="flex-grow-1">
+                        <span class="fw-bold d-block text-white" style="font-size: 0.95rem;">Added to Cart</span>
+                        <span class="text-white-50" style="font-size: 0.8rem;">Item has been added to your order.</span>
+                        <br />
+                        <a href="" class="text-white" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas"
+                            onclick="bootstrap.Toast.getInstance(document.getElementById('cartToast')).hide();"> View
+                            Cart </a>
+                    </div>
+                    <!-- <button type="button" class="btn btn-sm btn-theme-accent rounded-pill px-3 py-1 fw-bold shadow-sm"
+                        data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas"
+                        onclick="bootstrap.Toast.getInstance(document.getElementById('cartToast')).hide();"
+                        style="font-size: 0.75rem; background-color: var(--theme-accent); color: white; border: none;">
+                        View Cart
+                    </button> -->
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"
+                    aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Offcanvas Sidebar -->
+    <div class="offcanvas offcanvas-end shadow-sm" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel"
+        data-bs-scroll="true" style="width: 400px; max-width: 100vw;">
+        <!-- Header -->
+        <div class="offcanvas-header border-bottom border-gray-100 py-3">
+            <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-bag fs-5 text-dark"></i>
+                <h5 class="offcanvas-title font-display fw-bold mb-0" id="cartOffcanvasLabel"
+                    style="font-size: 1.1rem;">Shopping Cart</h5>
+            </div>
+            <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body p-0 d-flex flex-column" style="background-color: #f8fafc;">
+            <!-- Scrollable Content -->
+            <div class="flex-grow-1 overflow-y-auto px-4 py-3">
+                
+
+                <div class="cart-items mb-4">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <h6 class="font-display fw-bold text-dark mb-0" style="font-size: 0.95rem;">Order Items</h6>
+                        <span class="badge bg-theme rounded-pill" style="font-size: 0.75rem;">2 Items</span>
+                    </div>
+                    <div class="d-flex flex-column gap-3">
+                        <div
+                            class="p-3 bg-white rounded-3 border border-gray-100 shadow-sm d-flex gap-3 position-relative">
+                            <button class="btn btn-sm text-danger p-0 position-absolute top-0 end-0 mt-2 me-2"
+                                title="Remove Item"><i class="bi bi-trash3"></i></button>
+                            <img src="https://images.unsplash.com/photo-1530587191325-3db32d826c18?w=100&h=100&fit=crop"
+                                class="rounded-2 object-fit-cover" width="65" height="65" alt="PET Flakes">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-1 text-dark fw-bold pe-4 lh-sm" style="font-size: 0.9rem;">Clear PET
+                                    Flakes (Hot Washed)</h6>
+                                <div class="d-flex align-items-end justify-content-between mt-2">
+                                    <div class="fw-bold text-dark" style="font-size: 1rem;">৳ 45.00 <span
+                                            class="text-muted fw-normal" style="font-size: 0.75rem;">/ kg</span></div>
+                                    <div class="d-flex align-items-center bg-light rounded-pill px-1"
+                                        style="height: 28px; border: 1px solid var(--gray-200);">
+                                        <button class="btn p-0 text-secondary border-0"><i
+                                                class="bi bi-dash"></i></button>
+                                        <span class="fw-bold px-2 text-dark" style="font-size: 0.85rem;">1</span>
+                                        <button class="btn p-0 text-secondary border-0"><i
+                                                class="bi bi-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer -->
+            <div class="offcanvas-footer border-top border-gray-200 bg-white p-4 shadow-lg z-3">
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top border-gray-100 mb-0">
+                    <span class="fw-bold text-dark font-display" style="font-size: 1.1rem;">Amount Payable</span>
+                    <span class="fw-bold text-theme font-display" style="font-size: 1.4rem;">৳ 161.00</span>
+                </div>
+                <button type="button"
+                    class="btn btn-theme w-100 py-3 fw-bold rounded-3 d-flex align-items-center justify-content-center gap-2">Place
+                    Order <i class="bi bi-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const cartToastEl = document.getElementById('cartToast');
+            const cartToast = new bootstrap.Toast(cartToastEl, { delay: 3000 });
+            const cartCounter = document.querySelector('.cart-counter');
+
+            function updateCartCounter(change) {
+                if (cartCounter) {
+                    let currentCount = parseInt(cartCounter.innerText) || 0;
+                    let newCount = currentCount + change;
+                    if (newCount < 0) newCount = 0;
+                    cartCounter.innerText = newCount;
+                    cartCounter.style.transform = 'scale(1.4)';
+                    setTimeout(() => cartCounter.style.transform = 'scale(1)', 200);
+                }
+            }
+
+            function bindAddToCartEvent(btn) {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const parent = this.parentElement;
+                    const originalBtnHtml = this.outerHTML;
+                    const stepperHtml = `
+                        <div class="d-flex align-items-center justify-content-between rounded-5 px-2 product-stepper shadow-sm" style="background-color: var(--theme-dark); color: white; width: 100px; min-width: 100px; height: 38px; animation: scaleIn 0.2s ease-out; flex-shrink: 0;">
+                            <button class="btn p-0 text-white border-0 qty-decrease d-flex align-items-center justify-content-center" style="width: 24px; height: 24px;"><i class="bi bi-dash fs-5"></i></button>
+                            <span class="qty-value fw-bold font-display text-center" style="color: white; font-size: 0.95rem; width: 24px; transition: transform 0.1s;">1</span>
+                            <button class="btn p-0 text-white border-0 qty-increase d-flex align-items-center justify-content-center" style="width: 24px; height: 24px;"><i class="bi bi-plus fs-5"></i></button>
+                        </div>
+                    `;
+                    this.outerHTML = stepperHtml;
+                    cartToast.show();
+                    updateCartCounter(1);
+
+                    const stepperEl = parent.querySelector('.product-stepper');
+                    const decreaseBtn = stepperEl.querySelector('.qty-decrease');
+                    const increaseBtn = stepperEl.querySelector('.qty-increase');
+                    const qtyVal = stepperEl.querySelector('.qty-value');
+                    let qty = 1;
+
+                    increaseBtn.addEventListener('click', (ev) => {
+                        ev.preventDefault();
+                        qty++;
+                        qtyVal.textContent = qty;
+                        updateCartCounter(1);
+
+                        // Small bounce animation
+                        qtyVal.style.transform = 'scale(1.3)';
+                        setTimeout(() => qtyVal.style.transform = 'scale(1)', 100);
+                    });
+
+                    decreaseBtn.addEventListener('click', (ev) => {
+                        ev.preventDefault();
+                        qty--;
+                        updateCartCounter(-1);
+                        if (qty <= 0) {
+                            stepperEl.outerHTML = originalBtnHtml;
+                            const recreatedBtn = parent.querySelector('.btn-cart-icon');
+                            bindAddToCartEvent(recreatedBtn);
+                        } else {
+                            qtyVal.textContent = qty;
+                            // Small bounce animation
+                            qtyVal.style.transform = 'scale(0.8)';
+                            setTimeout(() => qtyVal.style.transform = 'scale(1)', 100);
+                        }
+                    });
+                });
+            }
+
+            document.querySelectorAll('.btn-cart-icon').forEach(btn => bindAddToCartEvent(btn));
+        });
+    </script>
+
+    <!-- Product Detail Modal -->
+    <div class="modal fade modal-product-detail" id="productDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" style="max-width: 450px;">
+            <div class="modal-content border-0 rounded-4 shadow-2xl overflow-hidden">
+                <div class="modal-header border-0 pb-0 d-flex align-items-center pt-3 px-4">
+                    <button type="button" class="btn btn-link text-dark pe-0 ms-n2 p-0" data-bs-dismiss="modal"
+                        style="width: auto;">
+                        <i class="bi bi-arrow-left fs-4 fw-bold"></i>
+                    </button>
+                    <h5 class="modal-title fw-bold flex-grow-1 ms-3 mb-0"
+                        style="font-size: 1.1rem; letter-spacing: -0.01em;">Product Details</h5>
+                </div>
+                <div class="modal-body">
+                    <!-- Image -->
+                    <div class="rounded-3 overflow-hidden mb-3 position-relative">
+                        <img src="https://images.unsplash.com/photo-1530587191325-3db32d826c18?w=800&h=450&fit=crop"
+                            alt="Product Image" class="img-fluid w-100 product-main-img"
+                            style="height: 200px; object-fit: cover;">
+                    </div>
+
+                    <!-- Stock Badge -->
+                    <div class="mb-3">
+                        <span class="badge rounded-pill bg-success fw-bold px-3 py-2"
+                            style="font-size: 0.8rem; background-color: #00ac3a !important;">Available Stock:
+                            50Kg</span>
+                    </div>
+
+                    <!-- Title -->
+                    <h3 class="fw-bold text-dark mb-4"
+                        style="font-size: 1.15rem; line-height: 1.4; letter-spacing: -0.01em;">100% Clear PET Bottles
+                        Plastic Scrap Scraps</h3>
+
+                    <!-- Price and Add Button -->
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                        <div class="d-flex align-items-baseline gap-1">
+                            <span class="text-dark fw-bold" style="font-size: 0.9rem;">৳</span><span class="fw-bold"
+                                style="font-size: 1.3rem;">120</span> <span class="text-dark fw-bold"
+                                style="font-size: 1rem;">(Per kg)</span>
+                        </div>
+                        <button class="btn fw-bold px-4 py-2 rounded-2 text-success border-0"
+                            style="font-size: 0.95rem; background-color: #e6fcf2; color: #008542 !important;">
+                            + Add
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Seller Container (Light Gray Background) -->
+                <div class="bg-gray-50 p-4 border-top">
+                    <h6 class="fw-normal mb-3 text-dark" style="font-size: 1.1rem;">Seller Contact Details</h6>
+                    <div class="d-flex align-items-start justify-content-between">
+                        <div class="d-flex gap-3">
+                            <img src="https://ui-avatars.com/api/?name=Shumon+Patoary&background=ffb6c1&color=000"
+                                class="rounded-circle" width="46" height="46" alt="Seller">
+                            <div>
+                                <h6 class="fw-bold mb-0 text-dark" style="font-size: 1rem;">Shumon Patoary</h6>
+                                <div class="text-secondary mb-2" style="font-size: 0.9rem;">01712 345678</div>
+                                <div class="text-secondary" style="font-size: 0.85rem; line-height: 1.4;">
+                                    House No: 30, Road No: 4, Block - D, Niketon,<br>Gulshan 01, Dhaka, Banagladesh
+                                </div>
+                            </div>
+                        </div>
+                        <a href="tel:01712345678"
+                            class="btn rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 ms-2"
+                            style="width: 38px; height: 38px; background-color: #00ac3a;">
+                            <i class="bi bi-telephone-fill text-white" style="font-size: 1.1rem;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

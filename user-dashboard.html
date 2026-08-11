@@ -292,6 +292,27 @@
 
                             <hr class="border-gray-200 my-2">
 
+                            <button
+                                class="nav-link d-flex align-items-center gap-3 py-3 px-4 text-start fw-semibold rounded-3 mb-1"
+                                id="nav-redeem-tab" data-bs-toggle="pill" data-bs-target="#nav-redeem" type="button"
+                                role="tab" aria-controls="nav-redeem" aria-selected="false">
+                                <i class="bi bi-gift fs-5"></i> Points Redeem
+                            </button>
+                            <button
+                                class="nav-link d-flex align-items-center gap-3 py-3 px-4 text-start fw-semibold rounded-3 mb-1"
+                                id="nav-certificates-tab" data-bs-toggle="pill" data-bs-target="#nav-certificates"
+                                type="button" role="tab" aria-controls="nav-certificates" aria-selected="false">
+                                <i class="bi bi-patch-check fs-5"></i> Certificates
+                            </button>
+                            <button
+                                class="nav-link d-flex align-items-center gap-3 py-3 px-4 text-start fw-semibold rounded-3 mb-1"
+                                id="nav-referral-tab" data-bs-toggle="pill" data-bs-target="#nav-referral"
+                                type="button" role="tab" aria-controls="nav-referral" aria-selected="false">
+                                <i class="bi bi-people fs-5"></i> Refer &amp; Earn
+                            </button>
+
+                            <hr class="border-gray-200 my-2">
+
                             <a href="login.html"
                                 class="nav-link text-danger d-flex align-items-center gap-3 py-3 px-4 text-start fw-semibold rounded-3">
                                 <i class="bi bi-box-arrow-right fs-5"></i> Log Out
@@ -1183,6 +1204,1029 @@
                             </div>
                         </div>
 
+                        <!-- 7. Points Redeem Tab -->
+                        <div class="tab-pane fade" id="nav-redeem" role="tabpanel" aria-labelledby="nav-redeem-tab">
+
+                            <!-- Sub-view: Redeem Hub -->
+                            <div class="subview is-active" data-subview="redeem-hub">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="section-heading mb-4">
+                                        <div>
+                                            <h4>Points Redeem</h4>
+                                            <p>Exchange your Ecopia &amp; Source points for data packs or mobile top-up</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Balance -->
+                                    <div class="p2-balance mb-3">
+                                        <div class="d-flex justify-content-between align-items-start mb-3">
+                                            <div>
+                                                <div class="p2-balance-label">Total Balance</div>
+                                                <div class="d-flex align-items-baseline gap-2 mt-1">
+                                                    <span class="p2-balance-value">1,240</span>
+                                                    <span class="p2-balance-unit">pts</span>
+                                                </div>
+                                            </div>
+                                            <div class="p2-balance-star"><i class="bi bi-star-fill"></i></div>
+                                        </div>
+                                        <div class="p2-split mb-3">
+                                            <div class="p2-split-source" style="width:68.5%;"></div>
+                                            <div class="p2-split-ecopia" style="width:31.5%;"></div>
+                                        </div>
+                                        <div class="p2-legend">
+                                            <span><i class="bi bi-circle-fill" style="color:#ffc94d;"></i>Source 850 pts</span>
+                                            <span><i class="bi bi-circle-fill" style="color:rgba(255,255,255,.55);"></i>Ecopia 390 pts</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="p2-promo mb-4">
+                                        <i class="bi bi-megaphone-fill"></i>
+                                        <span class="flex-grow-1">Eid offer — 10% bonus on Mobile Top-up till 12 Jul</span>
+                                        <i class="bi bi-chevron-right"></i>
+                                    </div>
+
+                                    <!-- Quick redeem -->
+                                    <div class="p2-section-label">Quick Redeem</div>
+                                    <div class="p2-quick mb-4">
+                                        <button type="button" class="p2-quick-chip" data-subview-go="redeem-topup">
+                                            <div class="p2-quick-title">৳20 top-up</div>
+                                            <div class="p2-quick-sub">40 pts</div>
+                                        </button>
+                                        <button type="button" class="p2-quick-chip" data-subview-go="redeem-datapack">
+                                            <div class="p2-quick-title">1 GB pack</div>
+                                            <div class="p2-quick-sub">150 pts</div>
+                                        </button>
+                                        <button type="button" class="p2-quick-chip" data-subview-go="redeem-datapack">
+                                            <div class="p2-quick-title">2 GB pack</div>
+                                            <div class="p2-quick-sub">280 pts</div>
+                                        </button>
+                                    </div>
+
+                                    <!-- Redeem options -->
+                                    <div class="p2-section-label">Redeem Options</div>
+                                    <div class="row g-3 mb-4">
+                                        <div class="col-md-6">
+                                            <button type="button" class="p2-option h-100" data-subview-go="redeem-datapack">
+                                                <span class="p2-tile p2-tile--blue"><i class="bi bi-wifi"></i></span>
+                                                <span class="flex-grow-1 min-w-0">
+                                                    <span class="p2-title d-block">Internet Data Pack</span>
+                                                    <span class="p2-sub d-block">1GB–20GB packs, all operators</span>
+                                                    <span class="p2-price d-block">From 150 pts</span>
+                                                </span>
+                                                <i class="bi bi-chevron-right p2-option-chev"></i>
+                                            </button>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <button type="button" class="p2-option h-100" data-subview-go="redeem-topup">
+                                                <span class="p2-tile p2-tile--amber"><i class="bi bi-phone"></i></span>
+                                                <span class="flex-grow-1 min-w-0">
+                                                    <span class="d-flex align-items-center gap-2">
+                                                        <span class="p2-title">Mobile Top-up</span>
+                                                        <span class="badge-clean" style="background:#fdecd2; color:#92400e;">Popular</span>
+                                                    </span>
+                                                    <span class="p2-sub d-block">Prepaid, postpaid &amp; Skitto recharge</span>
+                                                    <span class="p2-price d-block">From 40 pts</span>
+                                                </span>
+                                                <i class="bi bi-chevron-right p2-option-chev"></i>
+                                            </button>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="button" class="p2-option p2-option--muted" data-subview-go="redeem-history">
+                                                <span class="p2-tile p2-tile--slate"><i class="bi bi-clock-history"></i></span>
+                                                <span class="flex-grow-1 min-w-0">
+                                                    <span class="p2-title d-block">Redeem History</span>
+                                                    <span class="p2-sub d-block">Last redeem: ৳110 top-up · 05 Jul 2026</span>
+                                                </span>
+                                                <i class="bi bi-chevron-right p2-option-chev"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="p2-note p2-note--warn">
+                                        <i class="bi bi-info-circle-fill"></i>
+                                        <span>Redeem channel-wise point limits are configured by Ecopia Admin. Failed
+                                            redemptions are auto-refunded within 24 hours.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sub-view: Mobile Top-up -->
+                            <div class="subview" data-subview="redeem-topup">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="subview-head mb-4">
+                                        <button class="subview-back" type="button" data-subview-go="redeem-hub" aria-label="Back to Points Redeem">
+                                            <i class="bi bi-arrow-left"></i>
+                                        </button>
+                                        <div class="flex-grow-1 min-w-0">
+                                            <h4 class="subview-title">Mobile Top-up</h4>
+                                            <p class="subview-sub">Recharge any operator using your Ecopia points</p>
+                                        </div>
+                                        <span class="badge-clean flex-shrink-0" style="background:#e6f4ee; color:#0d382d;"><i
+                                                class="bi bi-star-fill me-1"></i>1,240 pts</span>
+                                    </div>
+
+                                    <div class="row g-4 g-lg-5">
+                                        <div class="col-lg-7">
+                                            <div class="mb-4">
+                                                <label class="p2-label">Mobile Number</label>
+                                                <div class="p2-field">
+                                                    <i class="bi bi-telephone-fill"></i>
+                                                    <input type="tel" value="01712 345 678" placeholder="01XXX XXX XXX">
+                                                    <button type="button" class="btn p-0 border-0 bg-transparent text-theme" title="Pick from contacts">
+                                                        <i class="bi bi-person-circle fs-5"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-4">
+                                                <label class="p2-label">Select Operator</label>
+                                                <div class="p2-ops">
+                                                    <button type="button" class="p2-op p2-op--gp is-selected">
+                                                        <span class="p2-op-badge"><img src="images/gp.png" alt=""></span><span class="p2-op-name">Grameenphone</span>
+                                                    </button>
+                                                    <button type="button" class="p2-op p2-op--bl">
+                                                        <span class="p2-op-badge"><img src="images/banglalink.png" alt=""></span><span class="p2-op-name">Banglalink</span>
+                                                    </button>
+                                                    <button type="button" class="p2-op p2-op--airtel">
+                                                        <span class="p2-op-badge"><img src="images/airtel.png" alt=""></span><span class="p2-op-name">Airtel</span>
+                                                    </button>
+                                                    <button type="button" class="p2-op p2-op--robi">
+                                                        <span class="p2-op-badge"><img src="images/robi.png" alt=""></span><span class="p2-op-name">Robi</span>
+                                                    </button>
+                                                    <button type="button" class="p2-op p2-op--tt">
+                                                        <span class="p2-op-badge"><img src="images/teletalk.png" alt=""></span><span class="p2-op-name">Teletalk</span>
+                                                    </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-4">
+                                                <label class="p2-label">Connection Type</label>
+                                                <div class="p2-seg">
+                                                    <button type="button" class="p2-seg-item is-active">Prepaid</button>
+                                                    <button type="button" class="p2-seg-item">Postpaid</button>
+                                                    <button type="button" class="p2-seg-item">Skitto</button>
+                                                </div>
+                                            </div>
+
+                                            <div>
+                                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                                    <label class="p2-label mb-0">Enter Amount</label>
+                                                    <span class="p2-meta">Min. ৳100 · Max ৳620</span>
+                                                </div>
+                                                <div class="p2-amount mb-3">
+                                                    <span class="p2-amount-cur">৳</span>
+                                                    <input type="text" value="500" inputmode="numeric">
+                                                    <span class="p2-conv">= 700 pts</span>
+                                                </div>
+                                                <div class="d-flex gap-2 flex-wrap">
+                                                    <button type="button" class="p2-preset">৳100</button>
+                                                    <button type="button" class="p2-preset">৳300</button>
+                                                    <button type="button" class="p2-preset is-active">৳500</button>
+                                                    <button type="button" class="p2-preset">Max ৳620</button>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-5">
+                                            <div class="subview-aside">
+                                                <div class="p2-summary">
+                                                    <div class="p2-section-label mb-3">Order Summary</div>
+                                                    <dl class="mb-0">
+                                                        <div class="p2-summary-row"><dt>Operator</dt><dd>Grameenphone</dd></div>
+                                                        <div class="p2-summary-row"><dt>Connection</dt><dd>Prepaid</dd></div>
+                                                        <div class="p2-summary-row"><dt>Recharge amount</dt><dd>৳ 500</dd></div>
+                                                        <div class="p2-summary-row"><dt>Eid bonus</dt><dd class="is-accent">+ ৳ 50</dd></div>
+                                                        <div class="p2-summary-row"><dt>Points to deduct</dt><dd class="is-accent">700 pts</dd></div>
+                                                        <div class="p2-summary-row"><dt>Balance after</dt><dd class="is-accent">540 pts</dd></div>
+                                                    </dl>
+                                                    <button class="btn btn-theme w-100 py-3 fw-bold rounded-3 mt-3"
+                                                        data-bs-toggle="modal" data-bs-target="#redeemConfirmModal">
+                                                        Continue — Recharge ৳550
+                                                    </button>
+                                                    <button class="btn btn-link w-100 py-2 fw-semibold rounded-3 mt-2 text-secondary text-decoration-none p2-cancel-ghost"
+                                                        data-subview-go="redeem-hub">Cancel</button>
+                                                </div>
+                                                <div class="p2-note mt-3">
+                                                    <i class="bi bi-shield-check"></i>
+                                                    <span>Recharge is delivered instantly. Points are only deducted once the operator confirms.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sub-view: Internet Data Pack -->
+                            <div class="subview" data-subview="redeem-datapack">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="subview-head mb-4">
+                                        <button class="subview-back" type="button" data-subview-go="redeem-hub" aria-label="Back to Points Redeem">
+                                            <i class="bi bi-arrow-left"></i>
+                                        </button>
+                                        <div class="flex-grow-1 min-w-0">
+                                            <h4 class="subview-title">Internet Data Pack</h4>
+                                            <p class="subview-sub">Redeem a data pack with your Ecopia points</p>
+                                        </div>
+                                        <span class="badge-clean flex-shrink-0" style="background:#e6f4ee; color:#0d382d;"><i
+                                                class="bi bi-star-fill me-1"></i>1,240 pts</span>
+                                    </div>
+
+                                    <div class="row g-4 g-lg-5">
+                                        <div class="col-lg-7">
+                                            <div class="mb-4">
+                                                <label class="p2-label">Mobile Number</label>
+                                                <div class="p2-field">
+                                                    <i class="bi bi-telephone-fill"></i>
+                                                    <input type="tel" value="01712 345 678" placeholder="01XXX XXX XXX">
+                                                    <button type="button" class="btn p-0 border-0 bg-transparent text-theme" title="Pick from contacts">
+                                                        <i class="bi bi-person-circle fs-5"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-4">
+                                                <label class="p2-label">Select Operator</label>
+                                                <div class="p2-ops">
+                                                    <button type="button" class="p2-op p2-op--gp is-selected">
+                                                        <span class="p2-op-badge"><img src="images/gp.png" alt=""></span><span class="p2-op-name">Grameenphone</span>
+                                                    </button>
+                                                    <button type="button" class="p2-op p2-op--bl">
+                                                        <span class="p2-op-badge"><img src="images/banglalink.png" alt=""></span><span class="p2-op-name">Banglalink</span>
+                                                    </button>
+                                                    <button type="button" class="p2-op p2-op--airtel">
+                                                        <span class="p2-op-badge"><img src="images/airtel.png" alt=""></span><span class="p2-op-name">Airtel</span>
+                                                    </button>
+                                                    <button type="button" class="p2-op p2-op--robi">
+                                                        <span class="p2-op-badge"><img src="images/robi.png" alt=""></span><span class="p2-op-name">Robi</span>
+                                                    </button>
+                                                    <button type="button" class="p2-op p2-op--tt">
+                                                        <span class="p2-op-badge"><img src="images/teletalk.png" alt=""></span><span class="p2-op-name">Teletalk</span>
+                                                    </button>
+                                                </div>
+                                            </div>
+
+                                            <div class="mb-4">
+                                                <label class="p2-label">Connection Type</label>
+                                                <div class="p2-seg">
+                                                    <button type="button" class="p2-seg-item is-active">Prepaid</button>
+                                                    <button type="button" class="p2-seg-item">Postpaid</button>
+                                                    <button type="button" class="p2-seg-item">Skitto</button>
+                                                </div>
+                                            </div>
+
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <label class="p2-label mb-0">Available Data Packs</label>
+                                                <span class="p2-meta">Grameenphone packs</span>
+                                            </div>
+                                            <div class="d-flex flex-column gap-2">
+                                                <div class="p2-pack">
+                                                    <div>
+                                                        <div class="p2-pack-size">1 GB</div>
+                                                        <div class="p2-meta">Validity 7 days</div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <span class="p2-amt">150 pts</span>
+                                                        <span class="p2-pack-radio"></span>
+                                                    </div>
+                                                </div>
+                                                <div class="p2-pack is-selected">
+                                                    <div>
+                                                        <span class="badge-clean mb-1 d-inline-block" style="background:#fdecd2; color:#92400e;">Popular</span>
+                                                        <div class="p2-pack-size">2 GB</div>
+                                                        <div class="p2-meta">Validity 7 days</div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <span class="p2-amt">280 pts</span>
+                                                        <span class="p2-pack-radio"><i class="bi bi-check-lg"></i></span>
+                                                    </div>
+                                                </div>
+                                                <div class="p2-pack">
+                                                    <div>
+                                                        <div class="p2-pack-size">5 GB</div>
+                                                        <div class="p2-meta">Validity 30 days</div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <span class="p2-amt">650 pts</span>
+                                                        <span class="p2-pack-radio"></span>
+                                                    </div>
+                                                </div>
+                                                <div class="p2-pack">
+                                                    <div>
+                                                        <span class="badge-clean mb-1 d-inline-block" style="background:#dcfce7; color:#15803d;">Best value</span>
+                                                        <div class="p2-pack-size">10 GB</div>
+                                                        <div class="p2-meta">Validity 30 days</div>
+                                                    </div>
+                                                    <div class="d-flex align-items-center gap-3">
+                                                        <span class="p2-amt">1,200 pts</span>
+                                                        <span class="p2-pack-radio"></span>
+                                                    </div>
+                                                </div>
+                                                <div class="p2-pack is-disabled">
+                                                    <div>
+                                                        <div class="p2-pack-size text-secondary">20 GB</div>
+                                                        <div class="p2-meta">Validity 30 days</div>
+                                                    </div>
+                                                    <div class="text-end">
+                                                        <div class="fw-bold text-danger" style="font-size:.8rem;">Insufficient points</div>
+                                                        <div class="p2-meta">Requires 2,500 pts</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-5">
+                                            <div class="subview-aside">
+                                                <div class="p2-summary">
+                                                    <div class="p2-section-label mb-3">Order Summary</div>
+                                                    <dl class="mb-0">
+                                                        <div class="p2-summary-row"><dt>Operator</dt><dd>Grameenphone</dd></div>
+                                                        <div class="p2-summary-row"><dt>Connection</dt><dd>Prepaid</dd></div>
+                                                        <div class="p2-summary-row"><dt>Selected pack</dt><dd>2 GB · 7 days</dd></div>
+                                                        <div class="p2-summary-row"><dt>Points to deduct</dt><dd class="is-accent">280 pts</dd></div>
+                                                        <div class="p2-summary-row"><dt>Balance after</dt><dd class="is-accent">960 pts</dd></div>
+                                                    </dl>
+                                                    <button class="btn btn-theme w-100 py-3 fw-bold rounded-3 mt-3"
+                                                        data-bs-toggle="modal" data-bs-target="#redeemConfirmModal">
+                                                        Continue — Redeem 2 GB
+                                                    </button>
+                                                    <button class="btn btn-link w-100 py-2 fw-semibold rounded-3 mt-2 text-secondary text-decoration-none p2-cancel-ghost"
+                                                        data-subview-go="redeem-hub">Cancel</button>
+                                                </div>
+                                                <div class="p2-note mt-3">
+                                                    <i class="bi bi-shield-check"></i>
+                                                    <span>Pack activates instantly. Points are only deducted once the operator confirms.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sub-view: Redeem History -->
+                            <div class="subview" data-subview="redeem-history">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="subview-head mb-4">
+                                        <button class="subview-back" type="button" data-subview-go="redeem-hub" aria-label="Back to Points Redeem">
+                                            <i class="bi bi-arrow-left"></i>
+                                        </button>
+                                        <div class="flex-grow-1 min-w-0">
+                                            <h4 class="subview-title">Redeem History</h4>
+                                            <p class="subview-sub">All your past point redemptions</p>
+                                        </div>
+                                        <button type="button" class="btn btn-white border rounded-3 fw-semibold px-3 py-2 flex-shrink-0"
+                                            style="font-size:.82rem;"><i class="bi bi-calendar3 me-1"></i>Date range</button>
+                                    </div>
+
+                                    <div class="row g-3 mb-4">
+                                        <div class="col-sm-4">
+                                            <div class="p2-row d-block text-center">
+                                                <div class="p2-meta">Redeemed this month</div>
+                                                <div class="p2-amt mt-1" style="font-size:1.3rem; color:var(--p2-brand);">480 pts</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div class="p2-row d-block text-center">
+                                                <div class="p2-meta">Transactions</div>
+                                                <div class="p2-amt mt-1" style="font-size:1.3rem;">4</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <div class="p2-row d-block text-center">
+                                                <div class="p2-meta">Auto-refunded</div>
+                                                <div class="p2-amt mt-1" style="font-size:1.3rem;">650 pts</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="oh-filter-bar mb-4">
+                                        <button class="btn btn-sm status-chip active" type="button">All <span class="oh-chip-count">4</span></button>
+                                        <button class="btn btn-sm status-chip" type="button">Success <span class="oh-chip-count">3</span></button>
+                                        <button class="btn btn-sm status-chip" type="button">Failed <span class="oh-chip-count">1</span></button>
+                                    </div>
+
+                                    <div class="p2-section-label">July 2026</div>
+                                    <div class="d-flex flex-column gap-2 mb-4">
+                                        <div class="p2-row">
+                                            <span class="p2-tile p2-tile--amber"><i class="bi bi-phone"></i></span>
+                                            <div class="flex-grow-1 min-w-0">
+                                                <div class="p2-title">Mobile Top-up</div>
+                                                <div class="p2-sub">৳110 · 01712 345 678</div>
+                                                <div class="p2-meta mt-1"><i class="bi bi-clock me-1"></i>05 Jul, 2:41 pm</div>
+                                            </div>
+                                            <div class="text-end flex-shrink-0">
+                                                <div class="p2-amt">− 200 pts</div>
+                                                <span class="oh-status-badge is-new mt-1">Success</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="p2-section-label">June 2026</div>
+                                    <div class="d-flex flex-column gap-2 mb-4">
+                                        <div class="p2-row">
+                                            <span class="p2-tile p2-tile--blue"><i class="bi bi-wifi"></i></span>
+                                            <div class="flex-grow-1 min-w-0">
+                                                <div class="p2-title">Internet Data Pack</div>
+                                                <div class="p2-sub">2 GB · 01712 345 678</div>
+                                                <div class="p2-meta mt-1"><i class="bi bi-clock me-1"></i>28 Jun, 11:05 am</div>
+                                            </div>
+                                            <div class="text-end flex-shrink-0">
+                                                <div class="p2-amt">− 280 pts</div>
+                                                <span class="oh-status-badge is-new mt-1">Success</span>
+                                            </div>
+                                        </div>
+                                        <div class="p2-row">
+                                            <span class="p2-tile p2-tile--blue"><i class="bi bi-wifi"></i></span>
+                                            <div class="flex-grow-1 min-w-0">
+                                                <div class="p2-title">Internet Data Pack</div>
+                                                <div class="p2-sub">5 GB · 01712 345 678</div>
+                                                <div class="p2-meta mt-1"><i class="bi bi-clock me-1"></i>21 Jun, 6:18 pm</div>
+                                            </div>
+                                            <div class="text-end flex-shrink-0">
+                                                <div class="p2-amt">− 650 pts</div>
+                                                <span class="oh-status-badge is-rejected mt-1">Failed</span>
+                                            </div>
+                                        </div>
+                                        <div class="p2-row">
+                                            <span class="p2-tile p2-tile--amber"><i class="bi bi-phone"></i></span>
+                                            <div class="flex-grow-1 min-w-0">
+                                                <div class="p2-title">Mobile Top-up</div>
+                                                <div class="p2-sub">৳50 · 01898 765 432</div>
+                                                <div class="p2-meta mt-1"><i class="bi bi-clock me-1"></i>14 Jun, 9:32 am</div>
+                                            </div>
+                                            <div class="text-end flex-shrink-0">
+                                                <div class="p2-amt">− 100 pts</div>
+                                                <span class="oh-status-badge is-new mt-1">Success</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="p2-note">
+                                        <i class="bi bi-arrow-counterclockwise"></i>
+                                        <span>Failed redemptions are auto-refunded to your points balance within 24 hours.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 8. Certificates Tab -->
+                        <div class="tab-pane fade" id="nav-certificates" role="tabpanel" aria-labelledby="nav-certificates-tab">
+
+                            <!-- Sub-view: Certificates Hub -->
+                            <div class="subview is-active" data-subview="cert-hub">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="d-flex align-items-start justify-content-between flex-wrap gap-3 mb-4">
+                                        <div class="section-heading mb-0">
+                                            <div>
+                                                <h4>Certificates</h4>
+                                                <p>Redeem your points for an official recognition certificate</p>
+                                            </div>
+                                        </div>
+                                        <span class="badge-clean" style="background:#e6f4ee; color:#0d382d;"><i
+                                                class="bi bi-star-fill me-1"></i>Available: 12,400 pts</span>
+                                    </div>
+
+                                    <div class="row g-3 mb-4">
+                                        <div class="col-lg-6">
+                                            <div class="p2-tier" style="--tier-color:#0d7a55; --tier-bg:#e2f3ec;">
+                                                <span class="p2-tier-star"><i class="bi bi-star-fill"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-tier-name">Basic</div>
+                                                    <div class="p2-tier-cost">5,000 pts</div>
+                                                    <div class="p2-eligible"><i class="bi bi-check-circle-fill"></i>You are eligible</div>
+                                                    <div><a href="#" class="p2-link js-cert-preview" data-cert="basic">Preview sample</a></div>
+                                                </div>
+                                                <button class="btn btn-theme fw-bold rounded-3 px-3 py-2 flex-shrink-0 js-cert-preview"
+                                                    data-cert="basic" style="font-size:.85rem;">Request</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-6">
+                                            <div class="p2-tier" style="--tier-color:#c99a1c; --tier-bg:#fbeeca;">
+                                                <span class="p2-tier-star"><i class="bi bi-star-fill"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-tier-name">Gold</div>
+                                                    <div class="p2-tier-cost">10,000 pts</div>
+                                                    <div class="p2-eligible"><i class="bi bi-check-circle-fill"></i>You are eligible</div>
+                                                    <div><a href="#" class="p2-link js-cert-preview" data-cert="gold">Preview sample</a></div>
+                                                </div>
+                                                <button class="btn btn-theme fw-bold rounded-3 px-3 py-2 flex-shrink-0 js-cert-preview"
+                                                    data-cert="gold" style="font-size:.85rem;">Request</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-6">
+                                            <div class="p2-tier is-locked" style="--tier-color:#78909c;">
+                                                <span class="p2-tier-star"><i class="bi bi-lock-fill"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-tier-name">Platinum</div>
+                                                    <div class="p2-tier-cost">15,000 pts</div>
+                                                    <div class="p2-meta mt-1">12,400 / 15,000 pts · 2,600 to go</div>
+                                                    <div class="p2-tier-progress"><span style="width:82.6%;"></span></div>
+                                                    <div class="mt-1"><a href="#" class="p2-link js-cert-preview" data-cert="platinum">Preview sample</a></div>
+                                                </div>
+                                                <button class="btn fw-bold rounded-3 px-3 py-2 flex-shrink-0 text-white" disabled
+                                                    style="font-size:.85rem; background:#b7c4c0; border:none;">Locked</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-6">
+                                            <div class="p2-tier is-locked" style="--tier-color:#3f6db3;">
+                                                <span class="p2-tier-star"><i class="bi bi-lock-fill"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-tier-name">Diamond</div>
+                                                    <div class="p2-tier-cost">20,000 pts</div>
+                                                    <div class="p2-meta mt-1">12,400 / 20,000 pts · 7,600 to go</div>
+                                                    <div class="p2-tier-progress"><span style="width:62%;"></span></div>
+                                                    <div class="mt-1"><a href="#" class="p2-link js-cert-preview" data-cert="diamond">Preview sample</a></div>
+                                                </div>
+                                                <button class="btn fw-bold rounded-3 px-3 py-2 flex-shrink-0 text-white" disabled
+                                                    style="font-size:.85rem; background:#b7c4c0; border:none;">Locked</button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button type="button" class="p2-option p2-option--muted mb-4" data-subview-go="cert-mine">
+                                        <span class="p2-tile p2-tile--slate"><i class="bi bi-file-earmark-text"></i></span>
+                                        <span class="flex-grow-1 min-w-0">
+                                            <span class="p2-title d-block">My Certificates <span class="text-secondary fw-normal">(3)</span></span>
+                                            <span class="p2-sub d-block">View &amp; download your generated certificates</span>
+                                        </span>
+                                        <i class="bi bi-chevron-right p2-option-chev"></i>
+                                    </button>
+
+                                    <div class="section-heading mb-3">
+                                        <div>
+                                            <h4>Corporate Certificate</h4>
+                                            <p>For Business, Institute &amp; Govt-Office accounts only</p>
+                                        </div>
+                                    </div>
+                                    <div class="p2-row flex-wrap">
+                                        <span class="p2-tile p2-tile--green"><i class="bi bi-buildings"></i></span>
+                                        <div class="flex-grow-1 min-w-0">
+                                            <div class="p2-title">Certificate on behalf of your organization</div>
+                                            <div class="p2-sub">Payment via SSLCommerz · Issued within 2 business days</div>
+                                        </div>
+                                        <div class="d-flex gap-2 flex-shrink-0">
+                                            <button class="btn btn-white border fw-bold rounded-3 px-3 py-2" style="font-size:.85rem;"
+                                                data-subview-go="corp-list">My Requests</button>
+                                            <button class="btn btn-theme fw-bold rounded-3 px-3 py-2" style="font-size:.85rem;"
+                                                data-subview-go="corp-request">Request</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sub-view: My Certificates -->
+                            <div class="subview" data-subview="cert-mine">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="subview-head mb-4">
+                                        <button class="subview-back" type="button" data-subview-go="cert-hub" aria-label="Back to Certificates">
+                                            <i class="bi bi-arrow-left"></i>
+                                        </button>
+                                        <div class="flex-grow-1 min-w-0">
+                                            <h4 class="subview-title">My Certificates</h4>
+                                            <p class="subview-sub">3 generated · download any as PDF</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="row g-3">
+                                        <div class="col-lg-6">
+                                            <div class="p2-row" style="--tier-color:#c99a1c;">
+                                                <span class="p2-cert-thumb"><i class="bi bi-star-fill"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Gold Certificate</div>
+                                                    <div class="p2-meta font-monospace">ECP-GLD-2026-000415</div>
+                                                    <div class="p2-meta mt-1"><i class="bi bi-calendar3 me-1"></i>05 Jul 2026</div>
+                                                </div>
+                                                <button class="p2-copy-btn flex-shrink-0"><i class="bi bi-download me-1"></i>PDF</button>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <div class="p2-row" style="--tier-color:#0d7a55;">
+                                                <span class="p2-cert-thumb"><i class="bi bi-star-fill"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Basic Certificate</div>
+                                                    <div class="p2-meta font-monospace">ECP-BSC-2026-000312</div>
+                                                    <div class="p2-meta mt-1"><i class="bi bi-calendar3 me-1"></i>12 May 2026</div>
+                                                </div>
+                                                <button class="p2-copy-btn flex-shrink-0"><i class="bi bi-download me-1"></i>PDF</button>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <div class="p2-row" style="--tier-color:#0d7a55;">
+                                                <span class="p2-cert-thumb"><i class="bi bi-star-fill"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Basic Certificate</div>
+                                                    <div class="p2-meta font-monospace">ECP-BSC-2025-000188</div>
+                                                    <div class="p2-meta mt-1"><i class="bi bi-calendar3 me-1"></i>20 Nov 2025</div>
+                                                </div>
+                                                <button class="p2-copy-btn flex-shrink-0"><i class="bi bi-download me-1"></i>PDF</button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="p2-note mt-4">
+                                        <i class="bi bi-patch-check-fill"></i>
+                                        <span>Every certificate carries a unique ID and a QR code that anyone can scan to
+                                            verify its authenticity on the Ecopia website.</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sub-view: Corporate Certificate Request -->
+                            <div class="subview" data-subview="corp-request">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="subview-head mb-4">
+                                        <button class="subview-back" type="button" data-subview-go="cert-hub" aria-label="Back to Certificates">
+                                            <i class="bi bi-arrow-left"></i>
+                                        </button>
+                                        <div class="flex-grow-1 min-w-0">
+                                            <h4 class="subview-title">Corporate Certificate</h4>
+                                            <p class="subview-sub">Request an official certificate for your organization</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="row g-4 g-lg-5">
+                                        <div class="col-lg-7">
+                                            <div class="p2-section-label">Applicant Details</div>
+                                            <div class="row g-3 mb-4">
+                                                <div class="col-md-6">
+                                                    <label class="p2-label">Applicant Name</label>
+                                                    <div class="p2-field"><i class="bi bi-person-fill"></i>
+                                                        <input type="text" value="Md. Rahim Uddin"></div>
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <label class="p2-label">Mobile Number</label>
+                                                    <div class="p2-field"><i class="bi bi-telephone-fill"></i>
+                                                        <input type="tel" value="01712 345 678"></div>
+                                                </div>
+                                            </div>
+
+                                            <div class="p2-section-label">Organization</div>
+                                            <div class="row g-3">
+                                                <div class="col-12">
+                                                    <label class="p2-label">Organization Name</label>
+                                                    <div class="p2-field"><i class="bi bi-buildings-fill"></i>
+                                                        <input type="text" value="Green Future Ltd."></div>
+                                                </div>
+                                                <div class="col-12">
+                                                    <label class="p2-label">Organization Address</label>
+                                                    <div class="p2-field"><i class="bi bi-geo-alt-fill"></i>
+                                                        <input type="text" value="House 12, Road 5, Banani, Dhaka"></div>
+                                                </div>
+                                                <div class="col-12">
+                                                    <label class="p2-label">Certificate Purpose</label>
+                                                    <div class="p2-field"><i class="bi bi-tag-fill"></i>
+                                                        <select>
+                                                            <option selected>CSR / Sustainability reporting</option>
+                                                            <option>Investor disclosure</option>
+                                                            <option>Compliance / Audit</option>
+                                                            <option>Other</option>
+                                                        </select>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-5">
+                                            <div class="subview-aside">
+                                                <div class="p2-summary">
+                                                    <div class="p2-section-label mb-3">Payment</div>
+                                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                                        <div>
+                                                            <div class="p2-meta">Certificate fee</div>
+                                                            <div class="p2-balance-value" style="font-size:1.7rem; color:var(--p2-brand-dark);">৳ 2,500</div>
+                                                        </div>
+                                                        <span class="badge-clean" style="background:#fff; color:#0d382d;">
+                                                            <i class="bi bi-shield-lock-fill me-1"></i>SSLCommerz</span>
+                                                    </div>
+                                                    <dl class="mb-0">
+                                                        <div class="p2-summary-row"><dt>Processing time</dt><dd>2 business days</dd></div>
+                                                        <div class="p2-summary-row"><dt>Delivery</dt><dd>PDF + email</dd></div>
+                                                    </dl>
+                                                    <button class="btn btn-theme w-100 py-3 fw-bold rounded-3 mt-3">
+                                                        Proceed to Payment <i class="bi bi-arrow-right ms-1"></i>
+                                                    </button>
+                                                    <button class="btn btn-link w-100 py-2 fw-semibold rounded-3 mt-2 text-secondary text-decoration-none p2-cancel-ghost"
+                                                        data-subview-go="cert-hub">Cancel</button>
+                                                </div>
+                                                <div class="p2-note mt-3">
+                                                    <i class="bi bi-info-circle-fill"></i>
+                                                    <span>Card details are handled entirely by SSLCommerz — Ecopia never
+                                                        stores your payment information.</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sub-view: My Corporate Certificates -->
+                            <div class="subview" data-subview="corp-list">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="subview-head mb-4">
+                                        <button class="subview-back" type="button" data-subview-go="cert-hub" aria-label="Back to Certificates">
+                                            <i class="bi bi-arrow-left"></i>
+                                        </button>
+                                        <div class="flex-grow-1 min-w-0">
+                                            <h4 class="subview-title">Corporate Certificates</h4>
+                                            <p class="subview-sub">3 requests · 1 processing</p>
+                                        </div>
+                                        <button class="btn btn-theme rounded-3 fw-bold px-3 py-2 flex-shrink-0" style="font-size:.85rem;"
+                                            data-subview-go="corp-request"><i class="bi bi-plus-lg me-1"></i>New Request</button>
+                                    </div>
+
+                                    <div class="d-flex flex-column gap-3">
+                                        <div class="p2-row flex-column align-items-stretch" style="--tier-color:#c2570a;">
+                                            <div class="d-flex align-items-center gap-3 w-100">
+                                                <span class="p2-tile p2-tile--slate"><i class="bi bi-file-earmark-pdf"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Green Future Ltd.</div>
+                                                    <div class="p2-meta font-monospace">ECP-CRP-2026-000091</div>
+                                                    <div class="p2-sub">CSR / Sustainability reporting</div>
+                                                </div>
+                                                <span class="oh-status-badge is-pending flex-shrink-0">Processing</span>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 border-top mt-3 pt-3"
+                                                style="border-color:#eef4f2 !important;">
+                                                <span class="p2-meta"><i class="bi bi-calendar3 me-1"></i>Requested 05 Jul 2026</span>
+                                                <span class="fw-bold" style="font-size:.8rem; color:#c2570a;">
+                                                    <i class="bi bi-hourglass-split me-1"></i>Awaiting payment verification</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="p2-row flex-column align-items-stretch">
+                                            <div class="d-flex align-items-center gap-3 w-100">
+                                                <span class="p2-tile p2-tile--green"><i class="bi bi-file-earmark-pdf"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Green Future Ltd.</div>
+                                                    <div class="p2-meta font-monospace">ECP-CRP-2026-000064</div>
+                                                    <div class="p2-sub">Investor disclosure</div>
+                                                </div>
+                                                <span class="oh-status-badge is-new flex-shrink-0">Issued</span>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 border-top mt-3 pt-3"
+                                                style="border-color:#eef4f2 !important;">
+                                                <span class="p2-meta"><i class="bi bi-calendar3 me-1"></i>Issued 12 Jun 2026</span>
+                                                <button class="btn btn-theme btn-sm fw-bold rounded-pill px-3">
+                                                    <i class="bi bi-download me-1"></i>Download PDF</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="p2-row flex-column align-items-stretch">
+                                            <div class="d-flex align-items-center gap-3 w-100">
+                                                <span class="p2-tile p2-tile--green"><i class="bi bi-file-earmark-pdf"></i></span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Green Future Ltd.</div>
+                                                    <div class="p2-meta font-monospace">ECP-CRP-2025-000039</div>
+                                                    <div class="p2-sub">CSR / Sustainability reporting</div>
+                                                </div>
+                                                <span class="oh-status-badge is-new flex-shrink-0">Issued</span>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 border-top mt-3 pt-3"
+                                                style="border-color:#eef4f2 !important;">
+                                                <span class="p2-meta"><i class="bi bi-calendar3 me-1"></i>Issued 03 Dec 2025</span>
+                                                <button class="btn btn-theme btn-sm fw-bold rounded-pill px-3">
+                                                    <i class="bi bi-download me-1"></i>Download PDF</button>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="p2-note mt-4">
+                                        <i class="bi bi-bell-fill"></i>
+                                        <span>Certificates are issued after payment verification, usually within 2
+                                            business days. You'll get an in-app notification when yours is ready.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 9. Refer & Earn Tab -->
+                        <div class="tab-pane fade" id="nav-referral" role="tabpanel" aria-labelledby="nav-referral-tab">
+
+                            <!-- Sub-view: Referral Hub -->
+                            <div class="subview is-active" data-subview="referral-hub">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="section-heading mb-4">
+                                        <div>
+                                            <h4>Refer &amp; Earn</h4>
+                                            <p>Invite people to Ecopia and earn bonus points for every join</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="p2-refer-hero mb-4">
+                                        <div class="row g-3 align-items-center">
+                                            <div class="col-md-8">
+                                                <h5 class="fw-bold mb-2 font-display" style="letter-spacing:-.02em;">Invite friends, earn points!</h5>
+                                                <p class="mb-3" style="font-size:.9rem; opacity:.88; max-width:420px;">
+                                                    Earn <strong>100 pts</strong> for every friend who joins Ecopia using
+                                                    your invite — and they get a welcome bonus too.</p>
+                                                <span class="p2-pill-glass"><i class="bi bi-gift-fill"></i>100 pts / referral</span>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="p2-stats">
+                                                    <div class="p2-stat">
+                                                        <div class="p2-stat-num">14</div>
+                                                        <div class="p2-stat-lbl">Joined</div>
+                                                    </div>
+                                                    <div class="p2-stat">
+                                                        <div class="p2-stat-num">1,200</div>
+                                                        <div class="p2-stat-lbl">Pts earned</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row g-4">
+                                        <div class="col-md-5">
+                                            <div class="p2-qr-card">
+                                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                                    <span class="p2-title">QR Code</span>
+                                                    <a href="#" class="p2-link"><i class="bi bi-share me-1"></i>Share</a>
+                                                </div>
+                                                <div class="p2-qr-frame mb-3">
+                                                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=170x170&data=ecopia.app/join/RAHIM26"
+                                                        width="170" height="170" alt="QR code to join Ecopia with Rahim's referral">
+                                                </div>
+                                                <div class="p2-sub">Scan to join Ecopia</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-7">
+                                            <div class="p2-section-label">Your Referral Code</div>
+                                            <div class="p2-copy mb-3">
+                                                <span class="p2-copy-val font-monospace">ECOPIA-RAHIM26</span>
+                                                <button type="button" class="p2-copy-btn"><i class="bi bi-clipboard me-1"></i>Copy</button>
+                                            </div>
+
+                                            <div class="p2-section-label">Your Invite Link</div>
+                                            <div class="p2-copy mb-4">
+                                                <span class="p2-copy-val">ecopia.app/join/RAHIM26</span>
+                                                <button type="button" class="p2-copy-btn"><i class="bi bi-clipboard me-1"></i>Copy</button>
+                                            </div>
+
+                                            <div class="p2-section-label">Share Via</div>
+                                            <div class="d-flex gap-2 flex-wrap mb-4">
+                                                <button type="button" class="p2-preset"><i class="bi bi-whatsapp me-1"></i>WhatsApp</button>
+                                                <button type="button" class="p2-preset"><i class="bi bi-facebook me-1"></i>Facebook</button>
+                                                <button type="button" class="p2-preset"><i class="bi bi-chat-dots me-1"></i>SMS</button>
+                                            </div>
+
+                                            <button class="btn btn-theme w-100 fw-bold rounded-3 py-3 mb-3">
+                                                <i class="bi bi-share-fill me-2"></i>Share Invite
+                                            </button>
+                                            <button type="button" class="p2-option" data-subview-go="referral-history">
+                                                <span class="p2-tile p2-tile--violet"><i class="bi bi-people-fill"></i></span>
+                                                <span class="flex-grow-1 min-w-0">
+                                                    <span class="p2-title d-block">Referral History</span>
+                                                    <span class="p2-sub d-block">14 joined · 2 pending credit</span>
+                                                </span>
+                                                <i class="bi bi-chevron-right p2-option-chev"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sub-view: Referral History -->
+                            <div class="subview" data-subview="referral-history">
+                                <div class="bg-white rounded-4 shadow-sm border border-gray-100 p-4 p-md-5">
+                                    <div class="subview-head mb-4">
+                                        <button class="subview-back" type="button" data-subview-go="referral-hub" aria-label="Back to Refer and Earn">
+                                            <i class="bi bi-arrow-left"></i>
+                                        </button>
+                                        <div class="flex-grow-1 min-w-0">
+                                            <h4 class="subview-title">Referral History</h4>
+                                            <p class="subview-sub">Everyone who joined using your invite</p>
+                                        </div>
+                                        <button class="btn btn-theme rounded-3 fw-bold px-3 py-2 flex-shrink-0" style="font-size:.85rem;"
+                                            data-subview-go="referral-hub"><i class="bi bi-plus-lg me-1"></i>Invite more</button>
+                                    </div>
+
+                                    <div class="p2-refer-hero mb-4">
+                                        <div class="row g-4 align-items-center">
+                                            <div class="col-md-6">
+                                                <div class="p2-balance-label">Total points earned</div>
+                                                <div class="d-flex align-items-baseline gap-2 mt-1 mb-3">
+                                                    <span class="p2-balance-value">1,200</span>
+                                                    <span class="p2-balance-unit">pts</span>
+                                                </div>
+                                                <div class="p2-split mb-2">
+                                                    <div style="width:58%; background:#4ade80;"></div>
+                                                </div>
+                                                <div style="font-size:.8rem; opacity:.8;">6 more invites to unlock a 500 pts bonus</div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="p2-stats">
+                                                    <div class="p2-stat">
+                                                        <div class="p2-stat-num">14</div>
+                                                        <div class="p2-stat-lbl">Joined</div>
+                                                    </div>
+                                                    <div class="p2-stat">
+                                                        <div class="p2-stat-num">12</div>
+                                                        <div class="p2-stat-lbl">Credited</div>
+                                                    </div>
+                                                    <div class="p2-stat">
+                                                        <div class="p2-stat-num">2</div>
+                                                        <div class="p2-stat-lbl">Pending</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="oh-filter-bar mb-4">
+                                        <button class="btn btn-sm status-chip active" type="button">All <span class="oh-chip-count">14</span></button>
+                                        <button class="btn btn-sm status-chip" type="button">Credited <span class="oh-chip-count">12</span></button>
+                                        <button class="btn btn-sm status-chip" type="button">Pending <span class="oh-chip-count">2</span></button>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="p2-section-label mb-0">Joined via your invite</span>
+                                        <span class="p2-meta">Showing 5 of 14</span>
+                                    </div>
+
+                                    <div class="row g-2 mb-3">
+                                        <div class="col-lg-6">
+                                            <div class="p2-row">
+                                                <span class="p2-avatar" style="background:#e2f3ec; color:#0d382d;">KA</span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Karim Ahmed</div>
+                                                    <div class="p2-meta">Joined 02 Jul 2026</div>
+                                                </div>
+                                                <div class="text-end flex-shrink-0">
+                                                    <div class="p2-amt text-secondary">+100 pts</div>
+                                                    <span class="oh-status-badge is-pending mt-1">Pending</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <div class="p2-row">
+                                                <span class="p2-avatar" style="background:#fdeada; color:#92400e;">FB</span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Fatema Begum</div>
+                                                    <div class="p2-meta">Joined 26 Jun 2026</div>
+                                                </div>
+                                                <div class="text-end flex-shrink-0">
+                                                    <div class="p2-amt p2-amt--plus">+100 pts</div>
+                                                    <span class="oh-status-badge is-new mt-1">Credited</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <div class="p2-row">
+                                                <span class="p2-avatar" style="background:#e3eefc; color:#1d4ed8;">SM</span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Sujon Mia</div>
+                                                    <div class="p2-meta">Joined 19 Jun 2026</div>
+                                                </div>
+                                                <div class="text-end flex-shrink-0">
+                                                    <div class="p2-amt p2-amt--plus">+100 pts</div>
+                                                    <span class="oh-status-badge is-new mt-1">Credited</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <div class="p2-row">
+                                                <span class="p2-avatar" style="background:#e8e6f8; color:#5b21b6;">NA</span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Nasrin Akter</div>
+                                                    <div class="p2-meta">Joined 08 Jun 2026</div>
+                                                </div>
+                                                <div class="text-end flex-shrink-0">
+                                                    <div class="p2-amt text-secondary">+100 pts</div>
+                                                    <span class="oh-status-badge is-pending mt-1">Pending</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <div class="p2-row">
+                                                <span class="p2-avatar" style="background:#dcfce7; color:#15803d;">RI</span>
+                                                <div class="flex-grow-1 min-w-0">
+                                                    <div class="p2-title">Rafiq Islam</div>
+                                                    <div class="p2-meta">Joined 30 May 2026</div>
+                                                </div>
+                                                <div class="text-end flex-shrink-0">
+                                                    <div class="p2-amt p2-amt--plus">+100 pts</div>
+                                                    <span class="oh-status-badge is-new mt-1">Credited</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <button class="btn btn-white border w-100 fw-semibold rounded-3 py-2 mb-4" style="font-size:.85rem;">
+                                        Load 9 more <i class="bi bi-chevron-down ms-1"></i></button>
+
+                                    <div class="p2-note">
+                                        <i class="bi bi-shield-check"></i>
+                                        <span>Referral points are credited once the invited user completes registration
+                                            and is activated by Ecopia Admin. Self-referrals are automatically rejected.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
 
@@ -1597,6 +2641,148 @@
         </div>
     </div>
 
+    <!-- Modal: Confirm Redemption -->
+    <div class="modal fade" id="redeemConfirmModal" tabindex="-1" aria-labelledby="redeemConfirmLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 shadow-lg overflow-hidden">
+                <div class="modal-header border-0 px-4 pt-4 pb-2">
+                    <h5 class="modal-title subview-title" id="redeemConfirmLabel">Confirm Redemption</h5>
+                    <button type="button" class="btn-close shadow-none ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body px-4 py-2">
+                    <div class="d-flex align-items-center gap-3 p-3 rounded-3 mb-3" style="background:#f2fbf7;">
+                        <span class="p2-tile p2-tile--amber"><i class="bi bi-phone"></i></span>
+                        <div class="min-w-0">
+                            <div class="p2-title">Mobile Top-up</div>
+                            <div class="p2-sub">৳500 + ৳50 Eid bonus → 01712 345 678</div>
+                        </div>
+                    </div>
+
+                    <dl class="mb-3">
+                        <div class="p2-summary-row"><dt>Operator</dt><dd>Grameenphone (Prepaid)</dd></div>
+                        <div class="p2-summary-row"><dt>Top-up amount</dt><dd>৳ 550 <span class="p2-meta">(incl. bonus)</span></dd></div>
+                        <div class="p2-summary-row"><dt>Points to deduct</dt><dd class="is-accent">700 pts</dd></div>
+                        <div class="p2-summary-row"><dt>Balance after</dt><dd class="is-accent">540 pts</dd></div>
+                    </dl>
+
+                    <div class="p2-note p2-note--warn">
+                        <i class="bi bi-exclamation-triangle-fill"></i>
+                        <span>Points once redeemed cannot be reversed. Please verify the mobile number before confirming.</span>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 px-4 pb-4 pt-3 flex-nowrap gap-2 justify-content-end p2-modal-actions">
+                    <button class="btn btn-white border py-2 px-4 fw-semibold rounded-3 m-0" data-bs-dismiss="modal">Cancel</button>
+                    <button class="btn btn-theme py-2 px-4 fw-bold rounded-3 m-0"
+                        data-modal-next="#redeemSuccessModal">Confirm &amp; Redeem</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Redemption Success -->
+    <div class="modal fade" id="redeemSuccessModal" tabindex="-1" aria-labelledby="redeemSuccessLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 shadow-lg overflow-hidden text-center">
+                <button type="button" class="btn-close shadow-none position-absolute" style="top:18px; right:18px; z-index:2;"
+                    data-bs-dismiss="modal" data-subview-go="redeem-hub" aria-label="Close"></button>
+                <div class="modal-body px-4 pt-5 pb-3">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3"
+                        style="width:82px; height:82px; background:#e2f3ec;">
+                        <i class="bi bi-check-lg" style="font-size:2.5rem; color:#0d7a55;"></i>
+                    </div>
+                    <h2 class="p2-balance-value mb-1" style="color:var(--p2-ink);" id="redeemSuccessLabel">৳550</h2>
+                    <p class="p2-sub mb-3">Top-up delivered to 01712 345 678</p>
+
+                    <div class="d-inline-flex align-items-center gap-2 rounded-pill px-3 py-2 mb-4"
+                        style="background:#eefaf3; font-size:.82rem;">
+                        <i class="bi bi-recycle" style="color:#0d7a55;"></i>
+                        <span class="text-secondary">Funded by your recycling ·
+                            <strong class="text-dark">2.2 kg plastic diverted</strong></span>
+                    </div>
+
+                    <dl class="mb-0 text-start">
+                        <div class="p2-summary-row"><dt>Phone</dt><dd>01712 345 678</dd></div>
+                        <div class="p2-summary-row"><dt>Points used</dt><dd class="is-accent">700 pts</dd></div>
+                        <div class="p2-summary-row"><dt>Timestamp</dt><dd>Today, 9:27 AM</dd></div>
+                        <div class="p2-summary-row"><dt>New balance</dt><dd class="is-accent">540 pts</dd></div>
+                    </dl>
+                </div>
+                <div class="modal-footer border-0 px-4 pb-4 pt-2">
+                    <button class="btn btn-theme w-100 py-3 fw-bold rounded-3" data-bs-dismiss="modal"
+                        data-subview-go="redeem-hub">Done</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Certificate Preview -->
+    <div class="modal fade" id="certPreviewModal" tabindex="-1" aria-labelledby="certPreviewLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg p2-cert-modal">
+            <div class="modal-content border-0 rounded-4 shadow-lg overflow-hidden">
+                <div class="modal-header border-0 px-4 pt-4 pb-2">
+                    <div class="min-w-0">
+                        <h5 class="modal-title subview-title" id="certPreviewLabel" data-cert-title>Gold Certificate</h5>
+                        <p class="subview-sub">Preview before you generate</p>
+                    </div>
+                    <button type="button" class="btn-close shadow-none ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body px-4 py-2">
+                    <div class="p2-cert-art mb-3" id="certPreviewCard" style="--tier-color:#a87c1c;">
+                        <span class="p2-cert-corner tl"></span>
+                        <span class="p2-cert-corner tr"></span>
+                        <span class="p2-cert-corner bl"></span>
+                        <span class="p2-cert-corner br"></span>
+
+                        <img class="p2-cert-logo" src="images/logo.svg" alt="Ecopia" width="185" height="51">
+                        <div class="p2-cert-divider"><span class="p2-cert-diamond"></span></div>
+                        <div class="p2-cert-kicker">Certificate of Recognition</div>
+
+                        <p class="p2-cert-presented">This certificate is proudly presented to</p>
+                        <h4 class="p2-cert-name" id="certPreviewName">Md. Rahim Uddin</h4>
+                        <div class="p2-cert-name-rule"></div>
+
+                        <p class="p2-cert-body">in recognition of an outstanding contribution to Bangladesh's circular
+                            economy through the recovery and recycling of plastic waste under the Ecopia platform.</p>
+
+                        <div class="p2-cert-tier" id="certPreviewTier">Gold Tier &nbsp;·&nbsp; 10,000 pts contributed</div>
+
+                        <div class="p2-cert-signs">
+                            <div class="p2-cert-sign text-start">
+                                <div class="p2-cert-sign-name">Aminur Rashid</div>
+                                <div class="p2-cert-sign-role">Technology Lead · UNDP</div>
+                            </div>
+                            <div class="p2-cert-qrbox">
+                                <img class="p2-cert-qr" id="certPreviewQr"
+                                    src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&amp;data=ecopia.app/verify/ECP-GLD-2026-000415"
+                                    alt="QR code to verify this certificate">
+                                <div class="p2-cert-verify" id="certPreviewId">ECP-GLD-2026-000415</div>
+                            </div>
+                            <div class="p2-cert-sign text-end">
+                                <div class="p2-cert-sign-name">05 July 2026</div>
+                                <div class="p2-cert-sign-role">Date Issued</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <dl class="mb-3" id="certPreviewSummary">
+                        <div class="p2-summary-row"><dt>Points to deduct</dt><dd class="is-accent">10,000 pts</dd></div>
+                        <div class="p2-summary-row"><dt>Balance after</dt><dd class="is-accent">2,400 pts</dd></div>
+                    </dl>
+
+                    <div class="p2-note">
+                        <i class="bi bi-info-circle-fill"></i>
+                        <span>Your full name and a unique certificate ID will be printed. Downloadable as PDF right
+                            after generation.</span>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 px-4 pb-4 pt-3 flex-nowrap gap-2 justify-content-end p2-modal-actions">
+                    <button class="btn btn-white border py-2 px-4 fw-semibold rounded-3 m-0" data-bs-dismiss="modal">Cancel</button>
+                    <button class="btn btn-theme py-2 px-4 fw-bold rounded-3 m-0" data-bs-dismiss="modal">Request Certificate</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <footer class="bg-white border-top border-gray-100 mt-auto pt-5 pb-4">
         <div class="container-fluid px-4 px-lg-5">
             <div class="row g-4 mb-5">
@@ -1867,6 +3053,158 @@
             });
 
             refreshCounts();
+        });
+
+        // Inline sub-view navigation (replaces nested modals)
+        document.addEventListener('DOMContentLoaded', () => {
+            function showSubview(name) {
+                const target = document.querySelector('[data-subview="' + name + '"]');
+                if (!target) return;
+                const pane = target.closest('.tab-pane');
+                if (!pane) return;
+                pane.querySelectorAll('[data-subview]').forEach(v => v.classList.remove('is-active'));
+                target.classList.add('is-active');
+                const top = pane.getBoundingClientRect().top + window.scrollY - 90;
+                window.scrollTo({ top: top, behavior: 'smooth' });
+            }
+
+            document.querySelectorAll('[data-subview-go]').forEach(trigger => {
+                trigger.addEventListener('click', function (e) {
+                    // Only block default for links; buttons may also carry data-bs-dismiss
+                    if (this.tagName === 'A') e.preventDefault();
+                    showSubview(this.getAttribute('data-subview-go'));
+                });
+            });
+
+            // Sequential modal handoff — waits for the current modal to fully close
+            // before opening the next, so backdrops never stack.
+            document.querySelectorAll('[data-modal-next]').forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const current = this.closest('.modal');
+                    const next = document.querySelector(this.getAttribute('data-modal-next'));
+                    if (!next) return;
+                    // Nothing to close, or it is already closing — just open the next one
+                    if (!current || !current.classList.contains('show')) {
+                        bootstrap.Modal.getOrCreateInstance(next).show();
+                        return;
+                    }
+                    current.addEventListener('hidden.bs.modal', () => {
+                        bootstrap.Modal.getOrCreateInstance(next).show();
+                    }, { once: true });
+                    bootstrap.Modal.getOrCreateInstance(current).hide();
+                });
+            });
+
+            // Switching sidebar tabs always resets that tab back to its hub view
+            document.querySelectorAll('#profile-tab [data-bs-toggle="pill"]').forEach(tabBtn => {
+                tabBtn.addEventListener('shown.bs.tab', function () {
+                    const pane = document.querySelector(this.getAttribute('data-bs-target'));
+                    if (!pane) return;
+                    const views = pane.querySelectorAll('[data-subview]');
+                    if (!views.length) return;
+                    views.forEach(v => v.classList.remove('is-active'));
+                    views[0].classList.add('is-active');
+                });
+            });
+        });
+
+        // Certificate tier preview swap
+        document.addEventListener('DOMContentLoaded', () => {
+            const certData = {
+                basic:    { title: 'Basic Certificate',    tier: 'Basic Tier \u00a0·\u00a0 5,000 pts contributed',    color: '#0d7a55', cost: '5,000 pts',  balance: '7,400 pts',  id: 'ECP-BSC-2026-000501' },
+                gold:     { title: 'Gold Certificate',     tier: 'Gold Tier \u00a0·\u00a0 10,000 pts contributed',    color: '#a87c1c', cost: '10,000 pts', balance: '2,400 pts',  id: 'ECP-GLD-2026-000415' },
+                platinum: { title: 'Platinum Certificate', tier: 'Platinum Tier \u00a0·\u00a0 15,000 pts contributed', color: '#607d8b', cost: '15,000 pts', balance: 'Not enough', id: 'ECP-PLT-2026-000102' },
+                diamond:  { title: 'Diamond Certificate',  tier: 'Diamond Tier \u00a0·\u00a0 20,000 pts contributed',  color: '#3f6db3', cost: '20,000 pts', balance: 'Not enough', id: 'ECP-DMD-2026-000044' }
+            };
+            const modalEl = document.getElementById('certPreviewModal');
+            if (!modalEl) return;
+            const modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+
+            document.querySelectorAll('.js-cert-preview').forEach(el => {
+                el.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const data = certData[el.getAttribute('data-cert')];
+                    if (!data) return;
+
+                    modalEl.querySelector('[data-cert-title]').textContent = data.title;
+                    const card = document.getElementById('certPreviewCard');
+                    card.style.setProperty('--tier-color', data.color);
+
+                    const tierEl = document.getElementById('certPreviewTier');
+                    tierEl.textContent = data.tier;
+                    tierEl.style.color = data.color;
+
+                    document.getElementById('certPreviewId').textContent = data.id;
+                    document.getElementById('certPreviewQr').src =
+                        'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=ecopia.app/verify/' + data.id;
+
+                    const vals = document.getElementById('certPreviewSummary').querySelectorAll('dd');
+                    vals[0].textContent = data.cost;
+                    vals[1].textContent = data.balance;
+
+                    modal.show();
+                });
+            });
+        });
+
+        // Demo-only selection states for the Phase-2 pickers
+        document.addEventListener('DOMContentLoaded', () => {
+            const pickOne = (container, items, activeClass) => {
+                items.forEach(item => item.addEventListener('click', () => {
+                    container.querySelectorAll('.' + activeClass).forEach(x => x.classList.remove(activeClass));
+                    item.classList.add(activeClass);
+                }));
+            };
+
+            document.querySelectorAll('.p2-ops').forEach(group =>
+                pickOne(group, group.querySelectorAll('.p2-op'), 'is-selected'));
+
+            document.querySelectorAll('.p2-seg').forEach(group =>
+                pickOne(group, group.querySelectorAll('.p2-seg-item'), 'is-active'));
+
+            document.querySelectorAll('.subview').forEach(view => {
+                const presets = view.querySelectorAll('.p2-preset');
+                const amount = view.querySelector('.p2-amount input');
+                if (presets.length && amount) {
+                    presets.forEach(btn => btn.addEventListener('click', () => {
+                        presets.forEach(b => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        const taka = (btn.textContent.match(/\d+/) || [])[0];
+                        if (taka) amount.value = taka;
+                    }));
+                }
+
+                const packs = view.querySelectorAll('.p2-pack:not(.is-disabled)');
+                packs.forEach(pack => pack.addEventListener('click', () => {
+                    packs.forEach(p => {
+                        p.classList.remove('is-selected');
+                        const r = p.querySelector('.p2-pack-radio');
+                        if (r) r.innerHTML = '';
+                    });
+                    pack.classList.add('is-selected');
+                    const radio = pack.querySelector('.p2-pack-radio');
+                    if (radio) radio.innerHTML = '<i class="bi bi-check-lg"></i>';
+                }));
+            });
+
+            // Copy-to-clipboard for referral code / link
+            document.querySelectorAll('.p2-copy-btn').forEach(btn => {
+                const row = btn.closest('.p2-copy');
+                if (!row) return;
+                btn.addEventListener('click', () => {
+                    const text = row.querySelector('.p2-copy-val').textContent.trim();
+                    const done = () => {
+                        const original = btn.innerHTML;
+                        btn.innerHTML = '<i class="bi bi-check-lg me-1"></i>Copied';
+                        setTimeout(() => { btn.innerHTML = original; }, 1600);
+                    };
+                    if (navigator.clipboard) {
+                        navigator.clipboard.writeText(text).then(done).catch(done);
+                    } else {
+                        done();
+                    }
+                });
+            });
         });
     </script>
     <!-- Cart Notification Toast -->
